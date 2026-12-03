@@ -22378,7 +22378,7 @@ width:200px;height:55px;justify-content: center;align-items:center;">
           <!-- FAQ 12 -->
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-swagann-12">
-              <span>12. How does the payout structure of an annuity work?</span>
+              <span>12. How does the payout structure work?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
 
@@ -22440,9 +22440,6 @@ width:200px;height:55px;justify-content: center;align-items:center;">
           </div>
 
         </div>
-
-
-
 
 
         <!-- WhatsApp Enquiry -->
@@ -22512,43 +22509,82 @@ width:200px;height:55px;justify-content: center;align-items:center;">
           </nav>
 
 
-        </div>
+       <script>
+              (function () {
+                const section = document.getElementById('insurance-faq');
+                if (!section) return;
+                const tabs = Array.from(section.querySelectorAll('[data-faq-tab]'));
+                const panels = Array.from(section.querySelectorAll('[data-faq-panel]'));
+                const search = section.querySelector('#faq-search');
+                const empty = section.querySelector('#faq-empty');
+                const expand = section.querySelector('#faq-expand-all');
+                const collapse = section.querySelector('#faq-collapse-all');
+                let activeKey = 'r2';
 
-      </div>
-
-      <script>
-        (function () {
-          const section = document.getElementById("insurance-faq");
-          if (!section) return;
-
-          const questions = section.querySelectorAll(".faq-question");
-
-          questions.forEach(function (button) {
-            button.addEventListener("click", function () {
-              const isOpen =
-                button.getAttribute("aria-expanded") === "true";
-
-              questions.forEach(function (otherButton) {
-                otherButton.setAttribute("aria-expanded", "false");
-                const answer = section.querySelector(
-                  "#" + otherButton.getAttribute("aria-controls")
-                );
-                if (answer) answer.hidden = true;
-              });
-
-              if (!isOpen) {
-                button.setAttribute("aria-expanded", "true");
-                const answer = section.querySelector(
-                  "#" + button.getAttribute("aria-controls")
-                );
-                if (answer) answer.hidden = false;
-              }
-            });
-          });
-        })();
-      </script>
+                function activePanel() { return panels.find(panel => panel.dataset.faqPanel === activeKey); }
+                function setQuestionState(button, open) {
+                  const answer = document.getElementById(button.getAttribute('aria-controls'));
+                  button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                  if (answer) answer.hidden = !open;
+                  const icon = button.querySelector('.faq-icon');
+                  if (icon) icon.textContent = open ? '−' : '+';
+                }
+                function filterQuestions() {
+                  const panel = activePanel();
+                  if (!panel) return;
+                  const term = (search.value || '').trim().toLocaleLowerCase();
+                  let visible = 0;
+                  panel.querySelectorAll('.faq-item').forEach(item => {
+                    const match = !term || item.textContent.toLocaleLowerCase().includes(term);
+                    item.hidden = !match;
+                    if (match) visible++;
+                    if (!match) setQuestionState(item.querySelector('.faq-question'), false);
+                  });
+                  empty.style.display = visible ? 'none' : 'block';
+                }
+                function activateTab(key, focusTab) {
+                  activeKey = key;
+                  tabs.forEach(tab => {
+                    const selected = tab.dataset.faqTab === key;
+                    tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+                    tab.tabIndex = selected ? 0 : -1;
+                    if (selected && focusTab) tab.focus();
+                  });
+                  panels.forEach(panel => { panel.hidden = panel.dataset.faqPanel !== key; });
+                  search.value = '';
+                  filterQuestions();
+                }
+                tabs.forEach((tab, index) => {
+                  tab.addEventListener('click', () => activateTab(tab.dataset.faqTab, false));
+                  tab.addEventListener('keydown', event => {
+                    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+                    event.preventDefault();
+                    let next = index;
+                    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+                    if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+                    if (event.key === 'Home') next = 0;
+                    if (event.key === 'End') next = tabs.length - 1;
+                    activateTab(tabs[next].dataset.faqTab, true);
+                  });
+                });
+                section.querySelectorAll('.faq-question').forEach(button => {
+                  button.addEventListener('click', () => setQuestionState(button, button.getAttribute('aria-expanded') !== 'true'));
+                });
+                search.addEventListener('input', filterQuestions);
+                expand.addEventListener('click', () => {
+                  const panel = activePanel();
+                  if (panel) panel.querySelectorAll('.faq-item:not([hidden]) .faq-question').forEach(button => setQuestionState(button, true));
+                });
+                collapse.addEventListener('click', () => {
+                  const panel = activePanel();
+                  if (panel) panel.querySelectorAll('.faq-question').forEach(button => setQuestionState(button, false));
+                });
+                activateTab('r2', false);
+              })();
+            </script>
     </section>
-
+        </div>
+        </div>
 
 
       <!-- ================= FOOTER ================= -->
