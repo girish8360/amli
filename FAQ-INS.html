@@ -1093,7 +1093,66 @@
   }
 
 
-  /* FAQ */
+  /* FAQ *Options Category Heading */
+
+ .faq-category-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 55px;
+
+    padding: 8px 15px 8px 145px;
+    margin: 15px 0 12px;
+
+    background-color: #850000;
+    color: #ffffff;
+
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+/* Logo positioning and clarity */
+
+.faq-category-logo {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 125px;
+    height: 38px;
+
+    object-fit: contain;
+    object-position: left center;
+
+    display: block;
+    max-width: none;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 576px) {
+
+    .faq-category-title {
+        min-height: 48px;
+        font-size: 17px;
+        padding: 8px 8px 8px 105px;
+    }
+
+    .faq-category-logo {
+        width: 90px;
+        height: 30px;
+        left: 10px;
+    }
+}
+
 
 
   /* ================= PRODUCT-WISE RESPONSIVE FAQ ================= */
@@ -3760,8 +3819,45 @@ width:200px;height:55px;justify-content: center;align-items:center;"></button>
             </div>
 
           </div>
+         
+          <div class="faq-panel" id="faq-panel-pio" role="tabpanel" aria-labelledby="faq-tab-pio" data-faq-panel="pio"
+            hidden>
+            <h3 class="faq-category-title faq-pio-title">
+
+              <img src="https://raw.githubusercontent.com/girish8360/amli/main/GridArt_20250228_090331226.jpg"
+                class="faq-category-logo" alt="Premium and Investment Options">
+
+
+
+              <span>Premium &amp; Investment Options</span>
+
+            </h3>
+           
+          </div>
+
+          <div class="faq-panel" id="faq-panel-csps" role="tabpanel" aria-labelledby="faq-tab-csps"
+            data-faq-panel="csps" hidden>
+            <h3 class="faq-category-title">
+              <img src="https://raw.githubusercontent.com/girish8360/amli/main/GridArt_20250228_090331226.jpg"
+                class="faq-category-logo" alt="Premium and Investment Options">
+
+
+              Claims, Servicing & Policy Support
+            </h3>
+
+          </div>
+
+          <div class="faq-panel" id="faq-panel-rao" role="tabpanel" aria-labelledby="faq-tab-rao" data-faq-panel="rao"
+            hidden>
+            <h3 class="faq-category-title">
+              <img src="https://raw.githubusercontent.com/girish8360/amli/main/GridArt_20250228_090331226.jpg"
+                class="faq-category-logo" alt="Premium and Investment Options"> Riders & Add-ons
+            </h3>
+
+          </div>
         </div>
 
+         
         <!-- NIVA BUPA GENERAL FAQ -->
 
 
@@ -3796,9 +3892,17 @@ width:200px;height:55px;justify-content: center;align-items:center;"></button>
 
         </div>
 
+       
         <div class="faq-panel" id="faq-panel-uhi" role="tabpanel" aria-labelledby="faq-tab-uhi" data-faq-panel="uhi"
           hidden>
-          <h3 class="faq-category-title">Understanding Health Insurance</h3>
+          <h3 class="faq-category-title" style="text-align: center;background:darkblue;">
+            <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+              alt="UHI">
+
+
+            Understanding Health Insurance
+          </h3>
+    
 
           <!-- NIVA BUPA-  q-1 -->
           <div class="faq-item">
@@ -4036,7 +4140,10 @@ width:200px;height:55px;justify-content: center;align-items:center;"></button>
 
         <div class="faq-panel" id="faq-panel-ch" role="tabpanel" aria-labelledby="faq-tab-ch" data-faq-panel="ch"
           hidden>
-          <h3 class="faq-category-title">Claims & Hospitalisation</h3>
+          <h3 class="faq-category-title">
+             <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+              alt="CH">
+           Claims & Hospitalisation</h3>
 
           <!-- NIVA BUPA-  q-1 -->
 
@@ -4336,7 +4443,11 @@ Remember: A waiting period determines when a particular illness becomes eligible
 
         <div class="faq-panel" id="faq-panel-rc" role="tabpanel" aria-labelledby="faq-tab-rc" data-faq-panel="rc"
           hidden>
-          <h3 class="faq-category-title">Renewal & Continuity</h3>
+          <h3 class="faq-category-title">
+             <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+              alt="RC">
+           
+           Renewal & Continuity</h3>
 
           <!-- NIVA BUPA-  q-1 -->
 
@@ -4474,7 +4585,10 @@ Remember: A waiting period determines when a particular illness becomes eligible
 
         <div class="faq-panel" id="faq-panel-ce" role="tabpanel" aria-labelledby="faq-tab-ce" data-faq-panel="ce"
           hidden>
-          <h3 class="faq-category-title"> Coverage & Exclusions </h3>
+          <h3 class="faq-category-title"> 
+             <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+              alt="CE">
+                      Coverage & Exclusions </h3>
 
           <!-- NIVA BUPA-  q-1 -->
           <div class="faq-item">
