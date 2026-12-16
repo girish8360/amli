@@ -1762,182 +1762,70 @@ fieldset {
     background: #ffffff;
   }
 
-/* FAQ */
-#insurance-faq {
-    --navy: #102b50;
-    --blue: #1763a5;
-    --text: #344054;
-    --line: #e5eaf0;
-    font-family: Arial, Helvetica, sans-serif;
-    background:darkblue;
-    color: #fff;
-    padding: 45px 18px;
-    box-sizing: border-box;
-  }
 
-  #insurance-faq * {
-    box-sizing: border-box;
-  }
+  /* FAQ   Options Category Heading */
 
-  #insurance-faq .faq-container {
-    max-width: 850px;
-    margin: auto;
- 
-  }
-
-  #insurance-faq .faq-header {
-    text-align: center;
-    margin-bottom: 30px;
-  }
-
-  #insurance-faq .faq-header h2 {
-    color: var(--navy);
-    font-size: clamp(25px, 5vw, 34px);
-    margin: 0 0 12px;
-    font-weight: 700;
-  }
-
-  #insurance-faq .faq-header p {
-    color: #667085;
-    font-size: 16px;
-    line-height: 1.6;
-    margin: 0;
-  }
-
-  #insurance-faq .faq-item {
-    border-bottom: 1px solid var(--line);
-  }
-
-  #insurance-faq .faq-question {
-    width: 100%;
-    background: #fff;
-    border: 0;
-    padding: 21px 8px;
+  .faq-category-title {
+    position: relative;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    text-align: left;
-    cursor: pointer;
-    color: var(--navy);
-    font-size: 17px;
-    font-weight: 700;
-    line-height: 1.5;
-  }
+    justify-content: center;
 
-  #insurance-faq .faq-question:hover {
-    color: var(--blue);
-  }
+    width: 100%;
+    min-height: 55px;
 
-  #insurance-faq .faq-question:focus-visible,
-  #insurance-faq .whatsapp-btn:focus-visible {
-    outline: 3px solid #80b7ee;
-    outline-offset: 3px;
-  }
+    padding: 8px 15px 8px 145px;
+    margin: 15px 0 12px;
 
-  #insurance-faq .faq-icon {
-    flex-shrink: 0;
+    background-color: #850000;
+    color: #ffffff;
+
+    font-family: "Times New Roman", serif;
     font-size: 24px;
-    color: var(--blue);
-    transition: transform 0.25s ease;
-  }
-
-  #insurance-faq .faq-question[aria-expanded="true"] .faq-icon {
-    transform: rotate(45deg);
-  }
-
-  #insurance-faq .faq-answer {
-    padding: 0 35px 21px 8px;
-    color: #475467;
-    font-size: 15.5px;
-    line-height: 1.8;
-  }
-
-  #insurance-faq .faq-answer p {
-    margin: 0;
-  }
-
-  #insurance-faq .faq-answer strong {
-    color: var(--navy);
-  }
-
-  #insurance-faq .faq-cta {
-    background: #f4f7fb;
-    border: 1px solid #e1e9f2;
-    border-radius: 12px;
+    font-weight: bold;
     text-align: center;
-    padding: 28px 18px;
-    margin-top: 32px;
+
+    box-sizing: border-box;
   }
 
-  #insurance-faq .faq-cta h3 {
-    color: var(--navy);
-    font-size: 22px;
-    margin: 0 0 12px;
+  /* Logo positioning and clarity */
+
+  .faq-category-logo {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 125px;
+    height: 38px;
+
+    object-fit: contain;
+    object-position: left center;
+
+    display: block;
+    max-width: none;
   }
 
-  #insurance-faq .faq-cta p {
-    color: #475467;
-    font-size: 15px;
-    line-height: 1.7;
-    margin: 0 0 20px;
-  }
+  /* Mobile responsiveness */
 
-  #insurance-faq .advisor-name {
-    color: var(--navy);
-    font-weight: 700;
-    font-size: 17px;
-    margin-bottom: 5px;
-  }
+  @media (max-width: 576px) {
 
-  #insurance-faq .advisor-detail {
-    font-size: 14px;
-    color: #667085;
-    line-height: 1.7;
-    margin-bottom: 18px;
-  }
-
-  #insurance-faq .whatsapp-btn {
-    display: inline-block;
-    background: #168b50;
-    color: #fff;
-    text-decoration: none;
-    padding: 13px 25px;
-    border-radius: 7px;
-    font-size: 15px;
-    font-weight: 700;
-    transition: background 0.2s ease;
-  }
-
-  #insurance-faq .whatsapp-btn:hover {
-    background: #106d3d;
-  }
-
-  @media (max-width: 600px) {
-    #insurance-faq {
-      padding: 32px 15px;
+    .faq-category-title {
+      min-height: 48px;
+      font-size: 17px;
+      padding: 8px 8px 8px 105px;
     }
 
-    #insurance-faq .faq-question {
-      font-size: 15.5px;
-      padding: 18px 4px;
-    }
-
-    #insurance-faq .faq-answer {
-      font-size: 14.5px;
-      padding-left: 4px;
-      padding-right: 20px;
-    }
-
-    #insurance-faq .faq-cta h3 {
-      font-size: 20px;
+    .faq-category-logo {
+      width: 90px;
+      height: 30px;
+      left: 10px;
     }
   }
- 
- /* FAQ */
-
 
   /* ================= PRODUCT-WISE RESPONSIVE FAQ ================= */
+
+
   #insurance-faq {
     --faq-navy: #003366;
     --faq-maroon: #800000;
@@ -1946,11 +1834,13 @@ fieldset {
     --faq-muted: #667085;
     --faq-line: #e4e8ee;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1450px;
     margin: 30px auto;
     padding: clamp(22px, 4vw, 48px) clamp(14px, 3vw, 28px);
     color: var(--faq-ink);
     background: #fff;
+
+
     border-top: 5px solid var(--faq-gold);
     border-bottom: 5px solid var(--faq-maroon);
     border-radius: 12px;
@@ -1965,9 +1855,10 @@ fieldset {
     box-sizing: border-box;
   }
 
+
   #insurance-faq .faq-container {
     width: 100%;
-    max-width: 1000px;
+    max-width: 950px;
     margin: 0 auto;
   }
 
@@ -2120,16 +2011,21 @@ fieldset {
     border-radius: 50%;
     color: darkblue background: #fff;
     font: 700 20px/1 Arial, sans-serif;
+    border: 1px solid var(--faq-navy);
   }
 
   #insurance-faq .faq-answer {
     padding: 14px 18px 17px;
-    color: #344054;
+    color: darkblue;
     background: #fff;
     font: 16px/1.7 Arial, Helvetica, sans-serif;
+    text-align: justify;
   }
 
   #insurance-faq .faq-answer p {
+    color: var(--faq-navy);
+    background: #f8fafc;
+    font: 700 17px/1.4 'Times New Roman', Georgia, serif;
     margin: 0;
   }
 
@@ -2152,8 +2048,9 @@ fieldset {
     padding: 12px 14px;
     border-left: 4px solid var(--faq-gold);
     background: #fbf8ee;
-    color: #5d5140;
+    color: darkblue;
     font: 14px/1.6 Arial, sans-serif;
+    text-align: justify;
   }
 
   #insurance-faq .faq-cta {
@@ -2305,6 +2202,7 @@ fieldset {
       font-size: 20px;
     }
   }
+ 
 
 
 <script>
@@ -2343,43 +2241,7 @@ fieldset {
     overflow: hidden;
   }
 
-  /*
-      The original artwork is 1459 × 342.
-      Keeping this aspect ratio makes the clickable overlay positions
-      line up with the artwork at every screen width.
-    */
-  .footer-inner {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 1459 / 342;
-    max-width: 1459px;
-    margin: 0 auto;
-  }
-
-  .footer-art {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: fill;
-    user-select: none;
-    -webkit-user-drag: none;
-  }
-
-  .hotspot {
-    position: absolute;
-    display: block;
-    z-index: 5;
-    cursor: pointer;
-    border-radius: 8px;
-    outline: none;
-  }
-
-  /* Invisible hover/focus feedback */
-  .hotspot:hover,
-  .hotspot:focus-visible {
-    background: rgba(255, 255, 255, 0.08);
-    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .35);
-  }
+  
 
 
   /* RESPONSIVE FOOTER */
@@ -9386,91 +9248,1741 @@ width:250px;height:150px;justify-content: center;align-items: center;"> <br>
 
     </section>
 
- 
+  <!-- ================= FAQ ================= -->
+  <div class="container-fluid px-2 px-sm-3 px-md-4 px-lg-5 py-3">
+    <section id="insurance-faq" class="faq-section" aria-labelledby="insurance-faq-title">
 
- <!-- ================= FAQ - NIVA BUPA ================= -->
+      <div class="faq-container" role="region" aria-label="Insurance FAQ">
+        <div class="faq-header">
 
-      <section id="insurance-faq" class="faq-section" aria-labelledby="insurance-faq-title">
-        <div class="faq-container">
-          <div class="faq-header">
-
-            <h3 id="insurance-faq-title" style="font-size:2rem;background: rgb(1, 1, 83);color: white;"> NIVA BUPA
-              HEALTH
-              <br> Frequently Asked Questions</h3>
-         
+          <h2 id="insurance-faq-title" style="font-size:2rem;background: rgb(1, 1, 83);color: white;">Commonly Asked
+            Questions
 
 
-            <p>Clear, practical answers to help you make informed life and health insurance decisions.</p>
+          </h2>
+          <div class="faq-tabs" role="tablist" aria-label="Choose an insurance FAQ category">
+
+            <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" style="display: flex;margin: auto;
+width:200px;height:55px;justify-content: center;align-items:center;">
+
+
+
+            <button class="faq-tab" type="button" role="tab" id="faq-tab-nb" aria-controls="faq-panel-nb"
+              aria-selected="true" data-faq-tab="nb"> </button>
+
+
+          </div>
+
+
+          <!-- NIVA BUPA GENERAL FAQ -->
+
+
+          <div class="faq-panel" id="faq-panel-nb" role="tabpanel" aria-labelledby="faq-tab-nb" data-faq-panel="nb"
+            hidden>
+            <h3 class="faq-category-title">Niva Bupa Health Insurance</h3>
+
+
           </div>
 
           <div class="faq-tabs" role="tablist" aria-label="Choose an insurance FAQ category">
- 
-
-            <button class="faq-tab" type="button" role="tab" id="faq-tab-r2" aria-controls="faq-panel-r2"
-              aria-selected="false" data-faq-tab="r2">ReAssure 2.0</button>
-
-            <button class="faq-tab" type="button" role="tab" id="faq-tab-r3" aria-controls="faq-panel-r3"
-              aria-selected="false" data-faq-tab="r3">ReAssure 3.0</button>
 
 
-            <button class="faq-tab" type="button" role="tab" id="faq-tab-aspire" aria-controls="faq-panel-aspire"
-              aria-selected="false" data-faq-tab="aspire">Aspire</button>
+
+            <button class="faq-tab" type="button" role="tab" id="faq-tab-uhi" aria-controls="faq-panel-uhi"
+              aria-selected="true" data-faq-tab="uhi">Understanding Health Insurance</button>
+
+
+
+            <button class="faq-tab" type="button" role="tab" id="faq-tab-ch" aria-controls="faq-panel-ch"
+              aria-selected="false" data-faq-tab="ch">Claims & Hospitalisation</button>
+
+
+            <button class="faq-tab" type="button" role="tab" id="faq-tab-rc" aria-controls="faq-panel-rc"
+              aria-selected="false" data-faq-tab="rc"> Renewal & Continuity </button>
+
+            <button class="faq-tab" type="button" role="tab" id="faq-tab-ce" aria-controls="faq-panel-ce"
+              aria-selected="false" data-faq-tab="ce"> Coverage & Exclusions</button>
+
+
 
 
           </div>
 
-          <div class="faq-tools">
-            <div class="faq-search-wrap"><input class="faq-search" type="search" id="faq-search"
-                placeholder="Search questions in this product..."
-                aria-label="Search questions in selected FAQ category">
-            </div>
-
-            <button class="faq-tool-btn" type="button" id="faq-expand-all">Expand All</button>
-            <button class="faq-tool-btn" type="button" id="faq-collapse-all">Collapse All</button>
-          </div>
-
-          <!----HEALTH-->
-
-
-          <!-- REASSURE 2.0 FAQ PANEL -->
-
-          <div class="faq-panel" id="faq-panel-r2" role="tabpanel" aria-labelledby="faq-tab-r2" data-faq-panel="r2"
+          <div class="faq-panel" id="faq-panel-uhi" role="tabpanel" aria-labelledby="faq-tab-uhi" data-faq-panel="uhi"
             hidden>
-            <h3 class="faq-category-title">Niva Bupa ReAssure 2.0</h3>
-            <img src="https://github.com/girish8360/amli/raw/main/RA2%20LOGO.jpg" style="display: flex;margin: auto;
-width:250px;height:100px;justify-content: center;align-items:center;">
+            <h3 class="faq-category-title" style="text-align: center;background:darkblue;">
+              <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+                alt="UHI">
 
+
+              Understanding Health Insurance
+            </h3>
+
+            <!-- NIVA BUPA-  q-1 -->
             <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-1">
-                <span>01. What is ReAssure 2.0?</span>
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-1">
+                <span>1. Why is health insurance necessary when I already have savings and investments?</span>
                 <span class="faq-icon" aria-hidden="true">+</span>
               </button>
 
-              <div class="faq-answer" id="faq-r2-1" hidden>
+              <div class="faq-answer" id="faq-uhi-1" hidden>
                 <p>
-                  ReAssure 2.0 is a comprehensive health insurance plan offered by Niva Bupa Health Insurance
-                  Company
-                  Limited. It provides coverage for hospitalisation expenses, pre-existing conditions, specified
-                  diseases,
-                  and additional benefits such as Booster+, Lock the Clock, and Safeguard+. The plan is designed
+                  Savings are meant to fulfil your financial goals, such as purchasing a house, educating your
+                  children,
+                  planning retirement and maintaining your lifestyle. Health insurance serves a different but equally
+                  important purpose – protecting those savings against unexpected medical expenses.
+                  A single major hospitalisation can consume a substantial portion of your lifetime savings. With
+                  medical
+                  treatment becoming increasingly expensive, depending entirely on personal savings can put your
+                  family's
+                  financial security at risk.
+                  Remember: The purpose of health insurance is not merely to pay hospital bills; it is to protect the
+                  wealth
+                  you have worked so hard to create.
+
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-2 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-2">
+                <span>2. How does health insurance help in managing healthcare costs?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-2" hidden>
+                <p>
+                  Health insurance helps in managing healthcare costs by providing financial protection against
+                  unexpected
+                  medical expenses. It covers a significant portion of the treatment costs, thereby reducing the
+                  burden
+                  on
+                  the policyholder's savings and investments.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-3 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-3">
+                <span>3. What is the difference between a health insurance policy and a critical illness
+                  policy?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-3" hidden>
+                <p>
+                  A health insurance policy provides coverage for hospitalisation expenses due to illness or injury,
+                  including
+                  room charges, surgery costs, and other medical expenses. It may also cover pre and
+                  post-hospitalisation
+                  expenses.
+                  A critical illness policy, on the other hand, provides a lump sum payment upon diagnosis of a
+                  specified
+                  critical illness, such as cancer, heart attack, or stroke. This payment can be used to cover
+                  treatment
+                  costs,
+                  lifestyle changes, or any other financial needs.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-4 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-4">
+                <span>4. What is the difference between Individual Health Insurance and Family Floater
+                  Insurance?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-4" hidden>
+                <p>
+                  Individual Health Insurance and Family Floater Insurance are two different types of health insurance
+                  policies that cater to different needs.<br>
+
+                  A Family Floater policy provides one common sum insured that can be utilised by any covered family
+                  member.
+                  For example, if a family purchases a ₹10 lakh family floater policy, the entire ₹10 lakh can
+                  generally
+                  be
+                  utilised by one insured member, subject to policy terms.
+                  A family floater can be economical for younger families, whereas individual coverage may be more
+                  appropriate when family members have significantly different ages or medical requirements.
+                  Niva Bupa offers different coverage configurations to help customers choose according to their
+                  family
+                  composition and requirements.
+
+                </p>
+              </div>
+            </div>
+
+
+            <!-- NIVA BUPA-  q-5 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-5">
+                <span>5. Can I purchase health insurance if I already have diabetes, hypertension, thyroid problems or
+                  another medical condition?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-5" hidden>
+                <p>
+                  Yes, having an existing medical condition does not automatically mean that you cannot obtain health
+                  insurance.
+                  However, acceptance of the proposal, applicable waiting periods, premium and any special conditions
+                  will
+                  depend on the insurer's underwriting assessment and the selected product.
+                  It is extremely important to disclose all existing diseases, medications, previous surgeries,
+                  consultations and relevant medical history honestly at the time of purchasing the policy.
+                  Under IRDAI's current framework, the waiting period for disclosed pre-existing diseases is subject
                   to
-                  offer
-                  flexibility, better protection, and enhanced value for policyholders.
+                  a
+                  maximum of 36 months of continuous coverage, although individual products may offer shorter periods.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-6 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-6">
+                <span>6. What is a waiting period in health insurance?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-6" hidden>
+                <p>
+                  A waiting period is the specified duration during which certain illnesses, treatments or medical
+                  conditions are not covered under the policy.
+                  Common categories include:
+                <ul>
+                  <li>Initial waiting period: Generally applicable to illnesses during the initial period of the
+                    policy,
+                    subject to accident-related exceptions.</li>
+                  <li>Pre-existing disease waiting period : Applicable to medical conditions existing before policy
+                    commencement.</li>
+                  <li>Specific disease waiting period: Applicable to certain listed illnesses and procedures.</li>
+                </ul>
+
+                The important point is that waiting periods are not necessarily permanent exclusions. Once the
+                applicable
+                waiting period has been completed through continuous coverage, eligible treatment may become payable.
+                </p>
+
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-7 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-7">
+                <span>7. What is the waiting period for pre-existing diseases?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-7" hidden>
+                <p>
+                  The waiting period for pre-existing diseases is the duration during which treatment for disclosed
+                  pre-existing conditions is not covered under the policy. As per IRDAI guidelines, this period can be
+                  up
+                  to 36 months of continuous coverage, although individual products may offer shorter periods.
+                  It is important to note that the waiting period starts from the policy commencement date and is
+                  applicable only if the pre-existing condition was disclosed at the time of purchasing the
+                  policy.<br>
+
+                  For example, if a customer has hypertension or diabetes and the applicable waiting period is
+                  completed,
+                  related hospitalisation expenses may become admissible subject to policy coverage, medical necessity
+                  and
+                  exclusions.
+
+                  Niva Bupa offers different products with different waiting-period structures. Therefore, customers
+                  should compare this feature carefully before making their selection.</p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-8 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-8">
+                <span>8. What is the difference between a co-payment and a deductible?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-8" hidden>
+                <p>
+                <ul>
+                  <li>
+                    A co-payment is a percentage of the admissible claim amount that the policyholder must pay
+                    out-of-pocket
+                    for each claim, while the insurance company pays the remaining percentage. For example, if a
+                    policy
+                    has
+                    a 20% co-payment and the admissible claim amount is ₹1 lakh, the policyholder would pay ₹20,000,
+                    and
+                    the insurer would pay ₹80,000.
+                  </li>
+                  <li>
+                    A deductible is a fixed amount that the policyholder must pay before the insurance coverage kicks
+                    in.
+                  </li>
+                </ul>
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-9 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-9">
+                <span>9. Can I choose a policy with a higher deductible to lower my premium?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-9" hidden>
+                <p>
+                  Yes, choosing a policy with a higher deductible can lower your premium, as you are agreeing to pay
+                  more
+                  out-of-pocket before the insurance coverage begins. However, it is important to carefully consider
+                  your
+                  financial situation and ability to cover the deductible amount in case of a claim.<br>
+
+
+                  For example, if a policy has a ₹10,000 deductible and the admissible claim amount is ₹50,000, the
+                  policyholder would pay ₹10,000, and the insurer would pay ₹40,000.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-10 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-uhi-10">
+                <span>10. What is the difference between in-patient (IP) and out-patient (OP) treatment?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-uhi-10" hidden>
+                <p>
+                <ul>
+                  <li>In-patient treatment refers to medical care that requires hospitalisation, where the patient is
+                    admitted to the hospital for at least 24 hours. This includes surgeries, treatments for serious
+                    illnesses, and other procedures that require extended care.</li>
+                  <li>Out-patient treatment refers to medical care that does not require hospitalisation. The patient
+                    visits a healthcare facility for diagnosis or treatment and returns home the same day. This
+                    includes routine check-ups, consultations, minor procedures, and follow-up visits.</li>
+                </ul>
+
+                </p>
+              </div>
+            </div>
+
+
+
+          </div>
+
+          <!-- CLAIMS & HOSPITALISATIONNIVA BUPA-  q-1 -->
+
+
+          <div class="faq-panel" id="faq-panel-ch" role="tabpanel" aria-labelledby="faq-tab-ch" data-faq-panel="ch"
+            hidden>
+            <h3 class="faq-category-title" style="text-align: center;background:darkblue;">
+              <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo"
+                alt="UHI">
+              Claims & Hospitalisation
+            </h3>
+
+            <!-- NIVA BUPA-  q-1 -->
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-1">
+                <span>1. What is the difference between cashless and reimbursement claims?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-1" hidden>
+                <p>
+                <ul>
+                  <li>Cashless claims: Cashless treatment: The insurer settles the admissible hospitalisation expenses
+                    directly with an eligible network hospital after the necessary authorisation.<br>Policyholders can
+                    receive treatment at network hospitals without paying upfront.
+                    The insurance company settles the bills directly with the hospital, subject to policy terms and
+                    conditions.</li>
+                  <li>Reimbursement claims: Policyholders pay for medical expenses out-of-pocket and then submit the
+                    bills to the insurance company for reimbursement, subject to policy terms and conditions.
+                  </li>
+                </ul>
+                Niva Bupa provides both claim facilities, subject to the policy terms, hospital eligibility and
+                applicable
+                claim procedures.
+                Cashless treatment can significantly reduce the immediate financial burden during hospitalisation.
+                However, deductibles, co-payments, non-payable items and expenses outside policy coverage may still
+                have
+                to be borne by the insured.
+              </div>
+            </div>
+
+
+
+            <!-- NIVA BUPA-  q-2 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-2">
+                <span>2. How does the cashless claim process work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-2" hidden>
+                <p>
+                  A cashless claim facility allows an insured person to receive eligible medical treatment at an
+                  insurer's
+                  network hospital without having to pay the entire approved hospital bill upfront.
+
+                  The process generally works as follows:
+
+                  1. **Choose a network hospital:** Visit a hospital listed in the insurer's applicable network.
+                  2. **Submit your health insurance details:** Provide your health card/e-card, policy details and
+                  identification documents at the insurance or TPA desk.
+                  3. **Pre-authorisation request:** The hospital sends a cashless authorisation request, along with
+                  the
+                  required medical information, to the insurer.
+                  4. **Claim assessment:** The insurer examines the request in accordance with the policy terms,
+                  coverage
+                  limits, waiting periods and medical necessity.
+                  5. **Cashless approval:** Once authorised, the insurer communicates the approved amount to the
+                  hospital.
+                  6. **Final settlement:** After treatment, the hospital submits the final bill and medical documents.
+                  The
+                  insurer settles the admissible amount directly with the hospital, subject to policy conditions.
+
+                </p>
+
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-3 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-3">
+                <span>3. Does cashless treatment mean that I will not have to pay anything at the hospital?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-3" hidden>
+                <p> Not necessarily. Cashless means that you generally do not have to arrange the entire approved
+                  hospital
+                  bill yourself. However, certain expenses may still be payable by you, such as:
+
+                  - Non-medical and non-payable expenses.
+                  - Expenses exceeding the available sum insured or applicable sub-limits.
+                  - Co-payment or deductible, wherever applicable.
+                  - Expenses falling under policy exclusions.
+                  - Any amount not approved or considered inadmissible under the policy.
+
+                  **A simple example:** If your hospital bill is ₹3,00,000 and the insurer approves ₹2,70,000 as
+                  admissible expenses, the remaining ₹30,000 may have to be borne by you, depending on the reason for
+                  the
+                  deduction.
+
+                  The objective of cashless treatment is to minimise the immediate financial burden during a medical
+                  emergency, allowing you and your family to concentrate on treatment and recovery rather than
+                  arranging
+                  a
+                  large amount of money.
+
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-4 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-4">
+                <span>4. What is the difference between a network hospital and a non-network hospital?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-4" hidden>
+                <p> The difference primarily relates to the hospital's arrangement with the insurance company for
+                  providing cashless treatment.
+                <ul>
+                  <h4>NETWORK HOSPITAL</h4>
+                  <li>Has an established cashless arrangement with the insurer.</li>
+                  <li>Cashless treatment can be requested through pre-authorisation. </li>
+                  <li> The insurer settles the approved amount directly with the hospital.</li>
+                  <li>Usually involves less immediate financial and administrative burden</li>
+                  <h4>NON-NETWORK HOSPITAL</h4>
+                  <li>Does not have a regular cashless network arrangement with the insurer.</li>
+                  <li>Generally, the patient pays the hospital first and subsequently applies for reimbursement</li>
+                  <li>The insured submits bills and medical documents for claim assessment</li>
+                  <li>Requires sufficient funds to pay the hospital initially.</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-5 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-5">
+                <span>5. What are the benefits of choosing a network hospital?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-5" hidden>
+                <p> Choosing a network hospital can make a significant difference during medical emergencies and
+                  planned
+                  hospitalisation.
+
+                  The major benefits include:
+
+                  1. **Reduced financial burden:** You generally do not need to arrange the entire hospital bill
+                  upfront
+                  for approved expenses.
+                  2. **Convenient claim processing:** The hospital coordinates with the insurer for pre-authorisation
+                  and
+                  final settlement.
+                  3. **Less paperwork for the patient:** Much of the claim-related documentation is coordinated
+                  directly
+                  between the hospital and insurer.
+                  4. **Better financial planning:** You can have greater clarity about the approved expenses and your
+                  potential out-of-pocket contribution.
+                  5. **Access to cashless facilities:** You can avail yourself of the insurer's cashless
+                  hospitalisation
+                  arrangement, subject to policy conditions and approval.
+                  6. **Additional benefits at selected preferred network hospitals:** Depending on the arrangement,
+                  certain hospitals may offer benefits such as reduced deposits, non-payable expense waivers or other
+                  patient conveniences.
+
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-6 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-6">
+                <span>6. How does the cashless treatment process work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-6" hidden>
+                <p>The cashless treatment process involves the following steps:<br>
+                  1. The policyholder presents their insurance card and other required documents at an empanelled
+                  hospital.<br>
+                  2. The hospital submits the necessary medical information and bills to the insurance company for
+                  review.<br>
+                  3. Upon approval, the insurance company settles the bill directly with the hospital.<br>
+                  4. The policyholder is responsible for any out-of-pocket expenses not covered by the policy.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-7 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-7">
+                <span>7. What documents are required for a health insurance claim?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-7" hidden>
+                <p>The following documents are typically required for a health insurance claim:<br>
+                  • Completed claim form<br>
+                  • Medical bills and receipts<br>
+                  • Doctor's prescription and reports<br>
+                  • Discharge summary<br>
+                  • Medical records and test results<br>
+                  • Identity proof and address proof
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-8 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-8">
+                <span>8. How can I find an empanelled hospital?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-8" hidden>
+                <p>Niva Bupa provides an online hospital-network search facility so customers can check hospitals in
+                  their
+                  preferred locations before admission.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-9 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-9">
+                <span>9. Does health insurance cover hospitalisation for less than 24 hours?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-9" hidden>
+                <p>Yes, certain treatments that do not require 24 hours of hospitalisation may also be covered under
+                  the
+                  Day Care Treatment benefit.<br>
+                  Day Care Treatment refers to medical procedures or surgeries that can be completed within a few
+                  hours
+                  and do not require an overnight stay in the hospital. Niva Bupa offers coverage for a range of day
+                  care
+                  procedures, subject to policy terms and conditions.
+
+                  However, the treatment must qualify under the applicable policy's day-care provisions. Not every
+                  outpatient consultation or minor procedure automatically qualifies
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-10 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-10">
+                <span>10. Are pre-hospitalisation and post-hospitalisation expenses covered?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-10" hidden>
+                <p>Many health insurance policies cover eligible medical expenses incurred before and after
+                  hospitalisation, subject to specified time limits and policy conditions.
+                  Those expenses may include:
+                <ul>
+                  <li>Diagnostics and investigations</li>
+                  <li>Prescribed medications</li>
+                  <li>Follow-up medical consultations</li>
+                  <li>Other eligible treatment-related expenses</li>
+                </ul>
+
+                The actual duration and admissibility depend on the selected Niva Bupa product and its policy wording.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-11 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-11">
+                <span>11. What is the waiting period for health insurance claims ?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-11" hidden>
+                <p> This is one of the most important aspects of health insurance, and it is frequently misunderstood.
+
+                  A waiting period is the specified duration during which certain illnesses, medical conditions or
+                  treatments are not eligible for coverage under the policy. It is important to understand that **a
+                  waiting period is not the time taken by the insurance company to process or settle a claim.**
+
+                  The principal types of waiting periods are:
+                <ol>
+                  <li>Initial waiting period : Generally, the first 30 days from policy commencement, during which
+                    illnesses are usually not covered, except accidents and other applicable exceptions. </li>
+                  <li>Pre-existing disease (PED) waiting period : Applies to medical conditions existing before policy
+                    commencement, subject to disclosure and policy terms. The regulatory maximum is generally 36
+                    months
+                    of
+                    continuous coverage. </li>
+                  <li>Specific disease waiting period : Applies to certain specified illnesses or treatments, such as
+                    particular surgeries or medical conditions, as listed in the policy. The regulatory maximum is
+                    generally 36 months.</li>
+                  <li>Maternity waiting period : Applies to maternity-related benefits, wherever included, according
+                    to
+                    the particular product's terms. </li>
+                </ol>
+                **An important point about waiting periods:**
+                <ul>
+                  <li>Waiting periods generally start from the commencement of the policy.</li>
+                  <li>Continuous renewal without a break is important for completing waiting periods.</li>
+                  <li>If you port or migrate an existing health insurance policy, eligible waiting-period credits from
+                    the
+                    previous policy may be carried forward, subject to applicable rules and continuity.
+                  </li>
+                  <li>Different illnesses may have different waiting periods under the same policy.</li>
+                  <li>An accident-related hospitalisation is generally exempt from the initial waiting period, subject
+                    to
+                    policy terms.</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-12 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ch-12">
+                <span>12. How does the claim settlement process work in health insurance?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ch-12" hidden>
+                <p>
+                  The claim settlement process in health insurance involves submitting a claim along with the required
+                  documentation to your insurer. The insurer will review the claim and, if approved, disburse the
+                  benefits directly to the hospital or to you, depending on the policy terms. It is important to
+                  ensure
+                  that all documents are accurate and complete to avoid delays in the settlement process.
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+
+          <!-- RENEWAL & CONTINUITY   -->
+
+
+
+          <div class="faq-panel" id="faq-panel-rc" role="tabpanel" aria-labelledby="faq-tab-rc" data-faq-panel="rc"
+            hidden>
+
+            <h3 class="faq-category-title" style="text-align: center;background:darkblue;"> <img
+                src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo" alt="UHI">
+              Renewal & Continuity</h3>
+
+            <!-- NIVA BUPA-  q-1 -->
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-rc-1">
+                <span>1. Can my health insurance company refuse to renew my policy if I make a claim?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-rc-1" hidden>
+                <p>
+                  No, as per IRDAI regulations, health insurance companies cannot refuse to renew a policy solely
+                  based
+                  on
+                  the fact that a claim has been made. Insurers are required to offer renewal of health insurance
+                  policies
+                  to policyholders, subject to the terms and conditions of the policy.<br>Health insurance is
+                  purchased
+                  to
+                  provide financial protection during medical emergencies, not merely to remain unused throughout the
+                  policy period
+                  <br> However, insurers may apply certain conditions or exclusions for specific pre-existing diseases
+                  or
+                  treatments after the waiting period has been completed. It is important to review the policy terms
+                  and
+                  conditions for any such provisions.
+                </p>
+
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-2 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-rc-2">
+                <span>2. What is the process for renewing my health insurance policy?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-rc-2" hidden>
+                <p>
+                  The process for renewing a health insurance policy typically involves the following steps:
+                <ul>
+                  <li>Receive renewal notice: The insurer will send a renewal notice before the policy's expiry date.
+                  </li>
+                  <li>Review policy terms: Check the coverage, sum insured, and any changes in terms or premiums.</li>
+                  <li>Make payment: Pay the renewal premium through the insurer's accepted payment methods.</li>
+                  <li>Receive confirmation: The insurer will provide confirmation of renewal and updated policy
+                    documents.
+                  </li>
+                </ul>
+                It is advisable to renew the policy before the expiry date to maintain continuous coverage and avoid
+                any
+                waiting periods for pre-existing conditions.
+                </p>
+              </div>
+            </div>
+
+
+            <!-- NIVA BUPA-  q-3 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-rc-3">
+                <span>3. What happens if I miss the renewal date for my health insurance policy?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-rc-3" hidden>
+                <p>
+                  If you miss the renewal date for your health insurance policy, you may face a gap in coverage. This
+                  can
+                  lead to the following consequences:
+                <ul>
+                  <li>Loss of coverage: Your policy may lapse, and you will not be covered for any medical expenses
+                    during
+                    the gap period.</li>
+                  <li>Waiting periods: If you renew after a lapse, you may have to serve waiting periods again for
+                    pre-existing
+                    conditions.</li>
+                  <li>Higher premiums: Insurers may charge higher premiums for late renewals or reinstatements.</li>
+                </ul>
+                It is important to renew your policy on time to ensure continuous coverage and avoid any potential
+                issues.<br>
+                IRDAI provides a grace period for payment of renewal premiums:
+                <ul>
+                  <li>15 days for monthly premium payment mode.</li>
+                  <li>30 days for other premium payment modes.</li>
+                </ul>
+                Paying within the applicable grace period helps preserve continuity benefits, including waiting-period
+                credits, subject to applicable terms.
+                However, customers should remember that coverage during the unpaid period is not necessarily available
+                for
+                annual premium policies.
+                Missing the grace period can result in a break in coverage and loss of accumulated continuity
+                benefits.
+
+                </p>
+              </div>
+            </div>
+
+
+
+            <!-- NIVA BUPA-  q-4 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-rc-4">
+                <span>4. Can I transfer my existing health insurance policy from another company to Niva Bupa?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-rc-4" hidden>
+                <p>
+
+                  Yes, you can transfer your existing health insurance policy from another company to Niva Bupa
+                  through
+                  a
+                  process called porting. Porting allows you to switch insurers while retaining the benefits of your
+                  existing policy, such as waiting periods for pre-existing conditions and coverage history.
+                  To initiate the porting process, you will need to submit a request to Niva Bupa before your current
+                  policy expires. The insurer will guide you through the necessary steps, including providing details
+                  of
+                  your existing policy and any required documentation.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-5 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-rc-5">
+                <span>5. What is the importance of continuous coverage in health insurance?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-rc-5" hidden>
+                <p>
+                  Continuous coverage is important in health insurance as it ensures that you maintain your benefits
+                  and
+                  waiting periods for pre-existing conditions. A lapse in coverage can lead to the loss of accumulated
+                  benefits and may require you to serve waiting periods again for certain conditions. Maintaining
+                  continuous coverage helps protect your financial security and access to healthcare services.
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="faq-panel" id="faq-panel-ce" role="tabpanel" aria-labelledby="faq-tab-ce" data-faq-panel="ce"
+            hidden>
+            <h3 class="faq-category-title" style="text-align: center;background:darkblue;"> <img
+                src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" class="faq-category-logo" alt="UHI">
+              Coverage & Exclusions </h3>
+
+            <!-- NIVA BUPA-  q-1 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-1">
+                <span>1. What should an ideal health insurance policy should cover?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-1" hidden>
+                <p>
+                  An ideal health insurance policy should cover a wide range of medical expenses, including
+                  hospitalisation,
+                  surgeries, doctor consultations, diagnostic tests, prescription medications, and preventive care. It
+                  should also provide coverage for pre-existing conditions, maternity benefits, and mental health
+                  services.
+                  Additionally, the policy should offer cashless treatment at network hospitals and have a reasonable
+                  waiting period for claims.</p>
+
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-2 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-2">
+                <span>2. What are the common exclusions in health insurance policies?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-2" hidden>
+                <p>
+                  Common exclusions in health insurance policies may include cosmetic procedures, dental surgeries,
+                  experimental treatments,
+                  alternative therapies, and certain pre-existing conditions during the waiting period.<br>
+                  Additionally,
+                  expenses related to self-inflicted injuries, substance abuse, and non-medical expenses such as
+                  transportation
+                  and accommodation are typically not covered. It is important to carefully review the policy terms
+                  and
+                  conditions to understand the specific exclusions applicable to your health insurance plan.
                 </p>
               </div>
 
-              <!-- FAQ 2 -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-2">
+            </div>
 
-                  <span>02. What are the major advantages of ReAssure 2.0 apart from hospitalisation
-                    coverage?</span>
+            <!-- NIVA BUPA-  q-3 -->
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-3">
+                <span>3. How can I understand the coverage and exclusions of my health insurance policy?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-3" hidden>
+                <p>
+                  To understand the coverage and exclusions of your health insurance policy, it is important to
+                  carefully
+                  read the policy document provided by the insurer. The policy document outlines the benefits,
+                  coverage
+                  limits, waiting periods, and any specific exclusions that apply to your plan.<br> Additionally, you
+                  can
+                  contact the insurer's customer service or consult with an insurance advisor to clarify any doubts or
+                  questions regarding your policy's coverage and exclusions.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-4 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-4">
+                <span>4. How can I extend my health insurance coverage? Are there any additional benefits or riders
+                  available with health insurance policies?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-4" hidden>
+                <p>
+                  Yes, many health insurance policies offer additional benefits or riders that can be added to the
+                  base
+                  policy for enhanced coverage. These may include critical illness riders, maternity benefits,
+                  personal
+                  accident coverage, and wellness programs. It is important to review the available riders and their
+                  associated costs to determine if they align with your healthcare needs and financial goals.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-5 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-5">
+                <span>5. What is Room Rent Limit, and why should I pay attention to it?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-5" hidden>
+                <p>
+                  <b>ROOM RENT LIMIT: Room Rent Limit refers to the maximum amount that an insurance policy will cover
+                    for
+                    hospital room
+                    charges. </b> A room rent limit is the maximum room category or room expense permitted under
+                  certain
+                  health insurance policies.
+                  If a policy has a room rent restriction and the insured chooses a room exceeding the permitted
+                  limit,
+                  proportionate deductions may apply to certain associated hospital expenses, depending on the policy
+                  wording.<br>
+                  A policy without a restrictive room rent limit can offer greater flexibility in selecting hospital
+                  accommodation.
+                  Therefore, customers should carefully compare room eligibility, proportionate deductions and
+                  associated
+                  conditions rather than looking only at the sum insured.<br>
+                  Understanding the
+                  room rent limit helps in selecting a policy that aligns with your preferred hospital and room type,
+                  ensuring that you are adequately covered during hospitalisation.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-6 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-6">
+                <span>6. Does health insurance cover maternity, pregnancy and newborn expenses?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-6" hidden>
+                <p>
+                  Many health insurance policies offer maternity and newborn coverage, subject to specific terms and
+                  conditions. This coverage may include expenses related to prenatal care, delivery, postnatal care,
+                  and
+                  newborn care. However, there may be waiting periods for maternity benefits, and certain policies may
+                  have limits on the number of pregnancies covered or the maximum sum insured for maternity
+                  expenses.<br>
+                  However, maternity coverage is not automatically included in every health insurance policy.<br>
+                  Customers planning a family should evaluate this requirement well in advance rather than purchasing
+                  a
+                  policy only when pregnancy is expected
+
+                  It is important to review the policy document to understand the specific maternity and newborn
+                  coverage provided by your health insurance plan.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-7 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-7">
+                <span>7. Are modern treatments and advanced medical procedures covered?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-7" hidden>
+                <p>
+                  The coverage for modern treatments and advanced medical procedures varies by insurance policy. Some
+                  policies may include coverage for these treatments, while others may have exclusions or limitations.
+                  It
+                  is important to review the policy document to understand the specific terms and conditions related
+                  to
+                  coverage for modern treatments and advanced medical procedures.<br>
+                  Modern healthcare increasingly relies on advanced medical procedures and technology-based
+                  treatments.
+                  Depending on the selected policy, eligible modern treatments may be covered subject to applicable
+                  conditions, limits, waiting periods and exclusions.
+                  Before purchasing a policy, customers should examine the coverage for advanced procedures and
+                  specialised treatments that may become relevant in the future.
+
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-8 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-8">
+                <span>8. Does health insurance cover AYUSH treatment?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-8" hidden>
+                <p>
+                  AYUSH refers to Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy systems of treatment.
+                  Eligible AYUSH hospitalisation expenses may be covered under health insurance, subject to the
+                  applicable
+                  policy conditions, recognised treatment facilities and other requirements.
+                  <br>
+
+                  The coverage for AYUSH treatments under health insurance policies varies by insurer and policy. Some
+                  policies may include coverage for AYUSH treatments, while others may have exclusions or limitations.
+                  It
+                  is important to review the policy document to understand the specific terms and conditions related
+                  to
+                  AYUSH treatment coverage.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-9 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-9">
+                <span>9. Are pre-existing conditions covered under health insurance policies?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-9" hidden>
+                <p>
+                  Coverage for pre-existing conditions varies by policy. Many health insurance policies have a waiting
+                  period for pre-existing conditions, during which claims related to those conditions may not be
+                  covered.
+                  After the waiting period is completed, eligible expenses for pre-existing conditions may be covered,
+                  subject to the policy terms and conditions.
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-10 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-10">
+                <span>10. Are OPD consultations, diagnostic tests and regular medicines covered?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-10" hidden>
+                <p>
+                  OPD consultations, diagnostic tests, and regular medicines are typically covered under most health
+                  insurance policies, but the extent of coverage may vary. <br>
+                  Not every health insurance policy automatically covers routine outpatient consultations, diagnostic
+                  investigations and medicines purchased without hospitalisation.
+                  Some products or optional benefits may provide OPD-related coverage, subject to specified limits and
+                  conditions.
+                  Customers who regularly incur outpatient medical expenses should specifically evaluate this benefit
+                  before selecting a policy.
+
+
+                </p>
+              </div>
+            </div>
+
+            <!-- NIVA BUPA-  q-11 -->
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-11">
+                <span>11.What are the major expenses that may not be covered under health insurance?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-11" hidden>
+                <p>
+                  While health insurance policies provide coverage for a wide range of medical expenses, there are
+                  certain
+                  costs that may not be covered or may have limitations. These include:
+                <ul>
+                  <li>Non-medical expenses such as transportation, accommodation, and personal care items</li>
+                  <li>Treatment during applicable waiting periods</li>
+                  <li>Specifically excluded illnesses or treatments</li>
+                  <li>Self-inflicted injuries or illnesses</li>
+                  <li>Substance abuse or addiction-related treatments</li>
+                  <li>Investigations and treatments not deemed medically necessary</li>
+                  <li>Treatment taken in Blacklisted Hospitals</li>
+
+                  <li>Pre-existing conditions during the waiting period</li>
+                  <li>Expenses related to cosmetic procedures</li>
+                  <li>Alternative or experimental treatments</li>
+                  <li>Expenses incurred outside the policy's geographical coverage area</li>
+                </ul>
+                It is important to review the policy terms and conditions to understand the extent of coverage and any
+                exclusions that may apply.
+                </p>
+              </div>
+            </div>
+
+
+            <!-- NIVA BUPA-  q-12 -->
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ce-12">
+                <span>12. What are the major exclusion clauses?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+
+              <div class="faq-answer" id="faq-ce-12" hidden>
+                <p>
+
+                  Major exclusion clauses in health insurance policies may include:
+                <ul>
+                  <li>Pre-existing conditions during the waiting period</li>
+                  <li>Cosmetic procedures and elective surgeries</li>
+                  <li>Experimental or investigational treatments</li>
+                  <li>Alternative therapies not recognised by the insurer</li>
+                  <li>Self-inflicted injuries or illnesses</li>
+                  <li>Substance abuse or addiction-related treatments</li>
+                  <li>Non-medical expenses such as transportation, accommodation, and personal care items</li>
+                  <li>Expenses incurred outside the policy's geographical coverage area</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+          <!-- ================= FAQ - NIVA BUPA ================= -->
+
+          <section id="insurance-faq" class="faq-section" aria-labelledby="insurance-faq-title">
+            <div class="faq-container">
+              <div class="faq-header">
+
+                <h2 id="insurance-faq-title" style="font-size:2rem;background: rgb(1, 1, 83);color: white;"> NIVA
+                  BUPA
+                  HEALTH
+                  <br> Frequently Asked Questions
+                  <img src="https://raw.githubusercontent.com/girish8360/amli/main/nb.jpg" style="display: flex;margin: auto;
+width:200px;height:55px;justify-content: center;align-items:center;">
+                </h2>
+
+
+                <p>Clear, practical answers to help you make informed life and health insurance decisions.</p>
+              </div>
+
+              <div class="faq-tabs" role="tablist" aria-label="Choose an insurance FAQ category">
+
+
+
+                <button class="faq-tab" type="button" role="tab" id="faq-tab-r2" aria-controls="faq-panel-r2"
+                  aria-selected="false" data-faq-tab="r2">ReAssure 2.0</button>
+
+                <button class="faq-tab" type="button" role="tab" id="faq-tab-r3" aria-controls="faq-panel-r3"
+                  aria-selected="false" data-faq-tab="r3">ReAssure 3.0</button>
+
+
+                <button class="faq-tab" type="button" role="tab" id="faq-tab-aspire" aria-controls="faq-panel-aspire"
+                  aria-selected="false" data-faq-tab="aspire">Aspire</button>
+
+
+              </div>
+
+              <div class="faq-tools">
+                <div class="faq-search-wrap"><input class="faq-search" type="search" id="faq-search"
+                    placeholder="Search questions in this product..."
+                    aria-label="Search questions in selected FAQ category">
+                </div>
+
+                <button class="faq-tool-btn" type="button" id="faq-expand-all">Expand All</button>
+                <button class="faq-tool-btn" type="button" id="faq-collapse-all">Collapse All</button>
+              </div>
+
+              <!----HEALTH-->
+
+
+              <!-- REASSURE 2.0 FAQ PANEL -->
+
+              <div class="faq-panel" id="faq-panel-r2" role="tabpanel" aria-labelledby="faq-tab-r2" data-faq-panel="r2"
+                hidden>
+                <h3 class="faq-category-title">Niva Bupa ReAssure 2.0</h3>
+                <img src="https://github.com/girish8360/amli/raw/main/RA2%20LOGO.jpg" style="display: flex;margin: auto;
+width:250px;height:100px;justify-content: center;align-items:center;">
+
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-1">
+                    <span>01. What is ReAssure 2.0?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-1" hidden>
+                    <p>
+                      ReAssure 2.0 is a comprehensive health insurance plan offered by Niva Bupa Health Insurance
+                      Company
+                      Limited. It provides coverage for hospitalisation expenses, pre-existing conditions, specified
+                      diseases,
+                      and additional benefits such as Booster+, Lock the Clock, and Safeguard+. The plan is designed
+                      to
+                      offer
+                      flexibility, better protection, and enhanced value for policyholders.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-2">
+
+                    <span>02. What are the major advantages of ReAssure 2.0 apart from hospitalisation
+                      coverage?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-2" hidden>
+                    <p>
+                      ReAssure 2.0 offers several advantages beyond hospitalisation coverage, including:
+                      <ul1>
+                        <li>ReAssure Forever – unlimited reinstatement feature, subject to the selected variant.
+                        </li>
+                        <li>Booster+ – carry forward unused Base Sum Insured, subject to applicable accumulation
+                          limits.
+                        </li>
+                        <li>Lock the Clock – applicable premium-age benefit subject to claim-related conditions.
+                        </li>
+                        <li>Safeguard+ – additional protection against specified non-payable expenses.</li>
+                        <li>Live Healthy – renewal discount based on eligible activity.</li>
+                        <li>Comprehensive coverage for pre-existing conditions after the waiting period.</li>
+                        <li>Coverage for specified diseases and procedures with defined waiting periods.</li>
+
+                        <li>Optional add-ons for enhanced protection.</li>
+
+                      </ul1>
+                      These features make ReAssure 2.0 a versatile health insurance solution that addresses a wide
+                      range
+                      of
+                      healthcare needs. However These benefits are subject to variant selection and policy
+                      conditions.
+
+                    </p>
+                  </div>
+                </div>
+
+
+                <!-- FAQ 03 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-3">
+
+                    <span>03. Why should I choose ReAssure 2.0 when several other health insurance plans are
+                      available?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-3" hidden>
+                    <p>
+                      ReAssure 2.0 offers a unique combination of features that differentiate it from conventional
+                      health
+                      insurance
+                      plans. It provides comprehensive coverage for hospitalisation, pre-existing conditions, and
+                      specified
+                      diseases, along with additional benefits such as Booster+, Lock the Clock, and Safeguard+.
+                      These
+                      features
+                      are designed to provide more flexibility, better protection, and enhanced value for
+                      policyholders.
+                      The
+                      availability of these benefits depends on the variant and selected options, making ReAssure
+                      2.0 a
+                      versatile
+                      health insurance solution that addresses a wide range of healthcare needs.<br>
+                      The right policy, however, should be selected based on your age, family medical history,
+                      existing
+                      insurance,
+                      coverage requirements and budget—not merely on the lowest premium.
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 04 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-4">
+                    <span>04. What exactly is ReAssure Forever? Does it mean unlimited coverage?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-4" hidden>
+                    <p>
+                      ReAssure Forever is a feature that allows for the unlimited reinstatement of the base sum
+                      insured
+                      after
+                      a
+                      claim, subject to the selected variant and policy conditions. It does not mean unlimited
+                      coverage
+                      in
+                      the
+                      sense of having no limits on claims; rather, it means that once a claim is made and the base
+                      sum
+                      insured
+                      is
+                      utilized, it can be reinstated without any upper limit for future claims. This feature is
+                      designed
+                      to
+                      provide extensive protection against repeated and potentially high-value hospitalisation
+                      expenses,
+                      reducing concerns about exhausting a conventional fixed sum insured during multiple major
+                      hospitalisations.
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 05 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-5">
+                    <span>05. What is Booster+, and how does it benefit me?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-5" hidden>
+                    <p>
+
+                      Booster+ is a feature that allows policyholders to carry forward any unused base sum insured
+                      from
+                      the
+                      previous policy year to the next, subject to applicable accumulation limits. This means that
+                      if
+                      you do
+                      not
+                      utilize your entire base sum insured in a given year, the unused portion can be added to
+                      your
+                      coverage
+                      for
+                      the following year, effectively increasing your available coverage. This feature provides
+                      additional
+                      financial protection and flexibility, especially in years when you may not require extensive
+                      medical
+                      care,
+                      allowing you to maximize the value of your health insurance policy.<br>
+                      Booster+ carries forward the unutilised base sum insured to subsequent policy years,
+                      allowing
+                      the
+                      accumulated benefit to grow up to the applicable maximum, which can be 10 times the base sum
+                      insured.
+
+                      For example, with a base cover of ₹10 lakh, the accumulated Booster+ benefit can potentially
+                      reach
+                      ₹1
+                      crore,
+                      subject to the policy conditions and accumulation rules.
+
+
+                    </p>
+                  </div>
+                </div>
+
+
+                <!-- FAQ 06  -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-6">
+
+                    <span>06. What is the difference between ReAssure Forever and Booster+?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-6" hidden>
+                    <p>
+
+                      ReAssure Forever and Booster+ are two distinct features of the ReAssure 2.0 health insurance
+                      plan,
+                      each
+                      serving different purposes. ReAssure Forever allows for the unlimited reinstatement of the
+                      base
+                      sum
+                      insured
+                      after a claim, ensuring that policyholders can continue to have coverage for future claims
+                      without
+                      any
+                      upper limit. On the other hand, Booster+ enables policyholders to carry forward any unused
+                      base
+                      sum
+                      insured
+                      from the previous policy year to the next, subject to accumulation limits. While ReAssure
+                      Forever
+                      focuses on
+                      maintaining coverage after claims, Booster+ enhances coverage by allowing unused benefits to
+                      accumulate
+                      over
+                      time, providing additional financial protection in subsequent years.
+                      <ul1>
+                        <li>ReAssure Forever: Unlimited reinstatement of base sum insured after a claim.</li>
+                        <li>Booster+: Carry forward unused base sum insured to the next policy year, subject to
+                          accumulation
+                          limits.</li>
+                      </ul1>
+                    </p>
+                  </div>
+                </div>
+
+
+                <!-- FAQ 07 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-7">
+                    <span>07. What is the waiting period for pre-existing diseases (PED) under ReAssure
+                      2.0?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-7" hidden>
+                    <p>
+                      <b>Pre-existing diseases such as hypertension, diabetes, thyroid disorders or other declared
+                        medical
+                        conditions
+                        are generally covered after **24 months of continuous coverage**, </b>provided they were
+                      declared
+                      and
+                      accepted
+                      by the insurer. Any applicable underwriting-specific exclusion or condition must also be
+                      considered
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-8">
+                    <span>08. Is there a waiting period for cataract, hernia, knee replacement or other specified
+                      diseases?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-8" hidden>
+                    <p> Yes, for certain specified diseases or procedures such as<b> cataract surgery, hernia
+                        repair,
+                        knee
+                        replacement,
+                        and similar conditions, there is typically a **24-month specific disease/procedure waiting
+                        period**
+                        from
+                        the
+                        policy start date.</b>
+                      This
+                      means that claims related to these conditions will only be eligible for coverage after the
+                      waiting
+                      period
+                      has
+                      been completed.Accident-related claims are treated differently under policy conditions. It
+                      is
+                      important
+                      to
+                      review the policy terms and conditions for any specific exclusions or
+                      additional waiting periods that may apply.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 9 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-9">
+                    <span>09. Is there a waiting period for maternity or childbirth-related expenses?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-9" hidden>
+                    <p>
+                      Yes, there is typically a **48-month waiting period** for maternity and childbirth-related
+                      expenses
+                      under
+                      ReAssure 2.0. This means that claims related to maternity care, including delivery and
+                      associated
+                      medical
+                      expenses, will only be eligible for coverage after the waiting period has been completed. It
+                      is
+                      important
+                      to review the policy terms and conditions for any specific exclusions or additional waiting
+                      periods
+                      that
+                      may apply to maternity benefits.</p>
+                  </div>
+                </div>
+
+                <!-- FAQ 10 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-10">
+                    <span>10. Are illnesses covered immediately from Day 1 of purchasing the policy?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-10" hidden>
+                    <p>
+                      <b>A **30-day initial waiting period** generally applies to illnesses during the first
+                        policy
+                        period</b>.
+                      However, accidental injuries covered under the policy are exempt from this initial waiting
+                      period
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 11 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-11">
+                    <span>11. Does ReAssure 2.0 have any permanent exclusions?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-11" hidden>
+                    <p>
+                      Yes, ReAssure 2.0 has certain permanent exclusions that are not covered under the policy.
+                      These
+                      typically
+                      include certain treatments expenses remain excluded as per policy terms. Examples include
+                      cosmetic
+                      surgery, investigation-only hospitalisation, non-medically necessary treatment, hazardous
+                      activities
+                      and
+                      treatment, self-inflicted injuries and certain high-risk
+                      medical conditionsat excluded.
+                      It is important to review the policy wording and exclusions section to understand the
+                      specific conditions that are permanently excluded from coverage.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 12` -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-12">
+                    <span>12. Does ReAssure 2.0 cover hospitalisation for less than 24 hours?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-12" hidden>
+                    <p>
+                      Yes, ReAssure 2.0 covers hospitalisation for less than 24 hours, provided that the treatment
+                      is
+                      medically
+                      necessary and meets the policy's definition of hospitalisation. This means that even if you
+                      are
+                      admitted
+                      to
+                      the hospital for a short duration, such as for day care procedures or treatments that
+                      require
+                      observation,
+                      you may still be eligible for coverage under the policy. It is important to ensure that the
+                      treatment
+                      is
+                      performed in a recognised hospital and that all policy conditions are met for the claim to
+                      be
+                      valid.<br>
+                      AYUSH hospitalisation has a 24-hour requirement.
+
+                    </p>
+                  </div>
+                </div>
+
+
+                <!-- FAQ 13 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-13">
+                    <span>13. Is the premium of ReAssure 2.0 justified when I rarely make claims?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-13" hidden>
+                    <p>
+                      The premium of ReAssure 2.0 is justified even if you rarely make claims because health
+                      insurance is
+                      primarily
+                      about financial protection rather than frequent usage. The value of having insurance lies in
+                      the
+                      peace
+                      of
+                      mind it provides, knowing that you are covered for unexpected medical expenses, which can be
+                      substantial
+                      and
+                      financially burdensome. Even if you do not make claims often, the coverage ensures that you
+                      are
+                      protected
+                      against high-cost hospitalizations, pre-existing conditions, and specified diseases when
+                      they
+                      occur.
+                      The
+                      features like ReAssure Forever and Booster+ further enhance the value by providing
+                      flexibility
+                      and
+                      additional
+                      benefits that can be utilized when needed, making the premium a worthwhile investment in
+                      your
+                      health
+                      and
+                      financial security.<br>
+                      Even one major hospitalisation can create a significant financial burden. The premium is
+                      therefore
+                      the
+                      cost
+                      of transferring a portion of that financial risk to the insurer. A claim-free year should be
+                      viewed as a blessing, not as a reason to remain uninsured.
+
+                    </p>
+                  </div>
+                </div>
+
+
+                <!-- FAQ 14` -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-14">
+                    <span>14. Will my entire hospital bill be paid under ReAssure 2.0?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+                  <div class="faq-answer" id="faq-r2-14" hidden>
+                    <p>
+
+                      ReAssure 2.0 is designed to cover hospitalisation expenses up to the base sum insured and
+                      any
+                      applicable
+                      accumulated benefits such as Booster+. However, it is important to note that certain
+                      exclusions,
+                      waiting
+                      periods, and policy terms may apply, which could affect the total amount reimbursed. While
+                      the
+                      policy
+                      aims
+                      to cover a significant portion of your hospital bill, there may be instances where some
+                      expenses
+                      are
+                      not
+                      covered or are subject to limits. It is essential to review the policy wording and
+                      understand
+                      the
+                      coverage
+                      details, including any co-payments, deductibles, or specific exclusions that may impact the
+                      reimbursement of
+                      your hospital bill.<br>The final payable amount depends on policy coverage, room
+                      eligibility,
+                      waiting
+                      periods, exclusions, co-payment, deductible, sub-limits and non-payable expenses.
+
+                      Optional Safeguard or Safeguard+ benefits may provide additional protection against
+                      specified
+                      non-payable
+                      items.
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 15 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-15">
+                    <span>15. What happens if I do not make a claim during the policy year?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-15" hidden>
+                    <p>
+                      Your unutilised sum insured can contribute towards the Booster+ accumulation, subject to the
+                      applicable
+                      terms. You may also qualify for a Live Healthy renewal discount based on eligible activity
+                      levels.
+
+                      Thus, a claim-free year can still provide value through the policy's accumulation and
+                      wellness-related
+                      benefits.
+
+
+                    </p>
+                  </div>
+                </div>
+
+                <!-- FAQ 16 -->
+                <div class="faq-item">
+                  <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-16">
+                    <span>16. How does the cashless facility work under ReAssure 2.0?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                  </button>
+
+                  <div class="faq-answer" id="faq-r2-16" hidden>
+                    <p>
+                      ReAssure 2.0 can be used at any hospital that is recognised by the insurer and meets the
+                      policy's
+                      criteria for hospitalisation. It is important to check with the insurer or refer to the
+                      policy
+                      documentation to
+                      confirm whether a specific hospital is included in the network or recognised for claims
+                      processing.
+                      While
+                      you
+                      may have the flexibility to choose your preferred hospital, using a recognised hospital can
+                      facilitate
+                      smoother
+                      claims processing and ensure that you receive the benefits of your health insurance
+                      coverage.<br>
+                      Cashless treatment is available through the applicable network and authorisation process.
+
+                      For a non-network hospital, reimbursement may be available subject to policy conditions.
+
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- REASSURE 3.0 FAQ PANEL -->
+            <div class="faq-panel" id="faq-panel-r3" role="tabpanel" aria-labelledby="faq-tab-r3" data-faq-panel="r3"
+              hidden>
+              <h3 class="faq-category-title">Niva Bupa ReAssure 3.0</h3>
+
+              <img src="https://github.com/girish8360/amli/raw/main/ra3%20logo.png" style="display: flex;margin: auto;
+width:250px;height:100px;justify-content: center;align-items:center;">
+
+              <!-- FAQ 1   -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-1">
+                  <span>1. What makes ReAssure 3.0 different from conventional health insurance plans?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-2" hidden>
+                <div class="faq-answer" id="faq-r3-1" hidden>
                   <p>
-                    ReAssure 2.0 offers several advantages beyond hospitalisation coverage, including:
+                    ReAssure 3.0 introduces an unlimited base sum insured option, designed to provide extensive
+                    protection
+                    against repeated and potentially high-value hospitalisation expenses.
+
+                    Its key advantage is the ability to reduce concerns about exhausting a conventional fixed sum
+                    insured
+                    during
+                    multiple major hospitalisations.<br>
+
+                    ReAssure 3.0 is designed to provide comprehensive health coverage with features that go beyond
+                    traditional
+                    health insurance plans. It offers options for modifying waiting periods, Day 1 coverage for
+                    certain
+                    conditions, and a range of additional benefits such as Booster+, Lock the Clock, and
+                    Safeguard+.
+                    These
+                    features aim to provide more flexibility, better protection, and enhanced value for
+                    policyholders
+                    compared
+                    to conventional health insurance plans.
+                    Its important features include:
                     <ul1>
                       <li>ReAssure Forever – unlimited reinstatement feature, subject to the selected variant.
                       </li>
@@ -9487,261 +10999,269 @@ width:250px;height:100px;justify-content: center;align-items:center;">
                       <li>Optional add-ons for enhanced protection.</li>
 
                     </ul1>
-                    These features make ReAssure 2.0 a versatile health insurance solution that addresses a wide
-                    range
-                    of
-                    healthcare needs. However These benefits are subject to variant selection and policy
-                    conditions.
+                    The availability of these benefits depends on the variant and selected options
 
                   </p>
                 </div>
               </div>
 
 
-              <!-- FAQ 03 -->
+              <!-- FAQ 2 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-3">
-
-                  <span>03. Why should I choose ReAssure 2.0 when several other health insurance plans are
-                    available?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-                <div class="faq-answer" id="faq-r2-3" hidden>
-                  <p>
-                    ReAssure 2.0 offers a unique combination of features that differentiate it from conventional
-                    health
-                    insurance
-                    plans. It provides comprehensive coverage for hospitalisation, pre-existing conditions, and
-                    specified
-                    diseases, along with additional benefits such as Booster+, Lock the Clock, and Safeguard+.
-                    These
-                    features
-                    are designed to provide more flexibility, better protection, and enhanced value for
-                    policyholders.
-                    The
-                    availability of these benefits depends on the variant and selected options, making ReAssure
-                    2.0 a
-                    versatile
-                    health insurance solution that addresses a wide range of healthcare needs.<br>
-                    The right policy, however, should be selected based on your age, family medical history,
-                    existing
-                    insurance,
-                    coverage requirements and budget—not merely on the lowest premium.
-
-                  </p>
-                </div>
-              </div>
-
-              <!-- FAQ 04 -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-4">
-                  <span>04. What exactly is ReAssure Forever? Does it mean unlimited coverage?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-2">
+                  <span>2. What does Unlimited Sum Insured actually mean?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-4" hidden>
+                <div class="faq-answer" id="faq-r3-2" hidden>
                   <p>
-                    ReAssure Forever is a feature that allows for the unlimited reinstatement of the base sum
-                    insured
-                    after
+                    Unlimited Sum Insured means that the base sum insured can be reinstated without any upper
+                    limit,
+                    rather
+                    than
+                    restricting the base sum insured to a fixed amount such as ₹10 lakh, ₹25 lakh or ₹50 lakh.
+                    ,subject to
+                    the selected variant and policy conditions. This feature is designed to provide extensive
+                    protection
+                    against repeated and potentially high-value hospitalisation expenses, reducing concerns about
+                    exhausting
                     a
-                    claim, subject to the selected variant and policy conditions. It does not mean unlimited
-                    coverage
-                    in
-                    the
-                    sense of having no limits on claims; rather, it means that once a claim is made and the base
-                    sum
-                    insured
-                    is
-                    utilized, it can be reinstated without any upper limit for future claims. This feature is
-                    designed
+                    conventional fixed sum insured during multiple major hospitalisations. However, it is
+                    important
                     to
-                    provide extensive protection against repeated and potentially high-value hospitalisation
-                    expenses,
-                    reducing concerns about exhausting a conventional fixed sum insured during multiple major
-                    hospitalisations.
-
+                    note
+                    that while the base sum insured may be unlimited, certain exclusions, waiting periods, and
+                    policy
+                    terms
+                    still apply.
                   </p>
                 </div>
               </div>
 
-              <!-- FAQ 05 -->
+              <!-- FAQ 3 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-5">
-                  <span>05. What is Booster+, and how does it benefit me?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-                <div class="faq-answer" id="faq-r2-5" hidden>
-                  <p>
-
-                    Booster+ is a feature that allows policyholders to carry forward any unused base sum insured
-                    from
-                    the
-                    previous policy year to the next, subject to applicable accumulation limits. This means that
-                    if
-                    you do
-                    not
-                    utilize your entire base sum insured in a given year, the unused portion can be added to your
-                    coverage
-                    for
-                    the following year, effectively increasing your available coverage. This feature provides
-                    additional
-                    financial protection and flexibility, especially in years when you may not require extensive
-                    medical
-                    care,
-                    allowing you to maximize the value of your health insurance policy.<br>
-                    Booster+ carries forward the unutilised base sum insured to subsequent policy years, allowing
-                    the
-                    accumulated benefit to grow up to the applicable maximum, which can be 10 times the base sum
-                    insured.
-
-                    For example, with a base cover of ₹10 lakh, the accumulated Booster+ benefit can potentially
-                    reach
-                    ₹1
-                    crore,
-                    subject to the policy conditions and accumulation rules.
-
-
-                  </p>
-                </div>
-              </div>
-
-
-              <!-- FAQ 06  -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-6">
-
-                  <span>06. What is the difference between ReAssure Forever and Booster+?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-3">
+                  <span>3. What is the waiting period for pre-existing diseases in ReAssure 3.0?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-6" hidden>
+                <div class="faq-answer" id="faq-r3-3" hidden>
                   <p>
-
-                    ReAssure Forever and Booster+ are two distinct features of the ReAssure 2.0 health insurance
-                    plan,
-                    each
-                    serving different purposes. ReAssure Forever allows for the unlimited reinstatement of the
-                    base
-                    sum
-                    insured
-                    after a claim, ensuring that policyholders can continue to have coverage for future claims
-                    without
-                    any
-                    upper limit. On the other hand, Booster+ enables policyholders to carry forward any unused
-                    base
-                    sum
-                    insured
-                    from the previous policy year to the next, subject to accumulation limits. While ReAssure
-                    Forever
-                    focuses on
-                    maintaining coverage after claims, Booster+ enhances coverage by allowing unused benefits to
-                    accumulate
-                    over
-                    time, providing additional financial protection in subsequent years.
-                    <ul1>
-                      <li>ReAssure Forever: Unlimited reinstatement of base sum insured after a claim.</li>
-                      <li>Booster+: Carry forward unused base sum insured to the next policy year, subject to
-                        accumulation
-                        limits.</li>
-                    </ul1>
-                  </p>
-                </div>
-              </div>
-
-
-              <!-- FAQ 07 -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-7">
-                  <span>07. What is the waiting period for pre-existing diseases (PED) under ReAssure 2.0?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-
-                <div class="faq-answer" id="faq-r2-7" hidden>
-                  <p>
-                    <b>Pre-existing diseases such as hypertension, diabetes, thyroid disorders or other declared
-                      medical
-                      conditions
-                      are generally covered after **24 months of continuous coverage**, </b>provided they were
-                    declared
+                    ReAssure 3.0 offers options for modifying the PED waiting period, including shorter waiting
+                    periods
                     and
-                    accepted
-                    by the insurer. Any applicable underwriting-specific exclusion or condition must also be
-                    considered
+                    eligible Day 1 coverage arrangements for specified conditions, subject to underwriting,
+                    applicable
+                    loading
+                    and policy acceptance. The selected option must be confirmed in the policy schedule.
+                  </p>
+                </div>
+              </div>
 
+              <!-- FAQ 4  -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-4">
+                  <span>4. Are there any exclusions or limitations under ReAssure 3.0?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-r3-4" hidden>
+                  <p>
+                    ReAssure 3.0 offers options for modifying the PED waiting period, including shorter waiting
+                    periods
+                    and
+                    eligible Day 1 coverage arrangements for specified conditions, subject to underwriting,
+                    applicable
+                    loading
+                    and policy acceptance. The selected option must be confirmed in the policy schedule.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-5">
+                  <span>5. Is every illness covered immediately after purchasing ReAssure 3.0?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-r3-5" hidden>
+                  <p> ReAssure 3.0 generally applies a <b>30-day initial waiting period</b> for illnesses during the
+                    first
+                    policy
+                    period. However, accidental injuries covered under the policy are exempt from this initial
+                    waiting
+                    period.
+                    Certain other diseases and pre-existing conditions have separate waiting periods unless an
+                    applicable
+                    modification has been accepted.
+
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 6 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-6">
+                  <span>6. If I have diabetes or hypertension, should I consider ReAssure 3.0?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-r3-6" hidden>
+                  <p>
+                    It is certainly worth evaluating.
+
+                    For individuals with existing medical conditions, the most important consideration is not
+                    simply
+                    the
+                    sum
+                    insured but also how soon the policy can cover those conditions.
+
+                    ReAssure 3.0 offers a Day 1 PED option, subject to underwriting and acceptance. This can help
+                    eligible
+                    customers obtain protection earlier than under a conventional waiting-period arrangement.
+
+                    The final recommendation should be based on your medical history, underwriting terms, premium
+                    and
+                    overall coverage requirements.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 7 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-7">
+                  <span>7. Is unlimited coverage really necessary? Wouldn't ₹10 lakh or ₹25 lakh be
+                    sufficient?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-r3-7" hidden>
+                  <p>
+                    The adequacy of coverage depends on your individual circumstances, including your family's
+                    financial
+                    responsibilities, lifestyle, and potential healthcare costs. While ₹10 lakh or ₹25 lakh may be
+                    sufficient
+                    for
+                    some, others may require higher coverage to ensure comprehensive protection against unexpected
+                    medical
+                    expenses. Unlimited coverage can provide peace of mind and financial security, especially in
+                    the
+                    event
+                    of
+                    multiple or high-cost hospitalisations. It is advisable to assess your specific needs and
+                    consult
+                    with
+                    a
+                    certified insurance advisor to determine the appropriate level of coverage for your situation.
+                    The
+                    objective
+                    is not to encourage unnecessary medical expenditure, but to protect family savings from the
+                    financial impact of unexpected healthcare requirements.
                   </p>
                 </div>
               </div>
 
               <!-- FAQ 8 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-8">
-                  <span>08. Is there a waiting period for cataract, hernia, knee replacement or other specified
-                    diseases?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-8">
+                  <span>8. Is ReAssure 3.0 more expensive because of unlimited coverage?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-8" hidden>
-                  <p> Yes, for certain specified diseases or procedures such as<b> cataract surgery, hernia
-                      repair,
-                      knee
-                      replacement,
-                      and similar conditions, there is typically a **24-month specific disease/procedure waiting
-                      period**
-                      from
-                      the
-                      policy start date.</b>
-                    This
-                    means that claims related to these conditions will only be eligible for coverage after the
-                    waiting
-                    period
-                    has
-                    been completed.Accident-related claims are treated differently under policy conditions. It is
-                    important
-                    to
-                    review the policy terms and conditions for any specific exclusions or
-                    additional waiting periods that may apply.
+                <div class="faq-answer" id="faq-r3-8" hidden>
+                  <p>
+                    Not necessarily. The premium for ReAssure 3.0 is determined by various factors, including the
+                    selected
+                    variant,
+                    age, health status, location, selected variant, sum insured option, medical history,
+                    additional
+                    benefits.
+                    and underwriting terms. While unlimited coverage may influence the premium, it does not
+                    automatically make the policy more expensive. It is important to compare the benefits and
+                    features
+                    of
+                    ReAssure 3.0 with other plans to assess its value in relation to your specific needs and
+                    budget.
+                    While
+                    unlimited coverage may involve a higher premium than some conventional plans, the comparison
+                    should
+                    be
+                    made
+                    on the basis of the actual protection offered.
+
+                    It is important to compare the additional premium against the potential financial exposure
+                    that
+                    could
+                    arise
+                    from exhausting a limited cover.
+
+
                   </p>
                 </div>
               </div>
 
               <!-- FAQ 9 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-9">
-                  <span>09. Is there a waiting period for maternity or childbirth-related expenses?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-9">
+                  <span>9. What is Lock the Clock in ReAssure 3.0?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
-                <div class="faq-answer" id="faq-r2-9" hidden>
+                <div class="faq-answer" id="faq-r3-9" hidden>
                   <p>
-                    Yes, there is typically a **48-month waiting period** for maternity and childbirth-related
-                    expenses
-                    under
-                    ReAssure 2.0. This means that claims related to maternity care, including delivery and
-                    associated
-                    medical
-                    expenses, will only be eligible for coverage after the waiting period has been completed. It
-                    is
-                    important
-                    to review the policy terms and conditions for any specific exclusions or additional waiting
-                    periods
-                    that
-                    may apply to maternity benefits.</p>
+                    Lock the Clock is a unique feature in ReAssure 3.0 that allows policyholders to maintain their
+                    premium
+                    age
+                    even after a claim, subject to certain conditions. This means that if you make a claim, your
+                    premium
+                    age
+                    will not increase, potentially keeping your future premiums lower than they would be under a
+                    traditional
+                    policy structure. This feature is designed to provide financial relief and stability for
+                    policyholders
+                    who
+                    may face increased healthcare costs due to claims while ensuring that their insurance remains
+                    affordable
+                    in
+                    the long term. The specific terms and conditions of Lock the Clock should be reviewed in the
+                    policy
+                    documentation.
+
+
+                  </p>
                 </div>
               </div>
 
               <!-- FAQ 10 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-10">
-                  <span>10. Are illnesses covered immediately from Day 1 of purchasing the policy?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-10">
+                  <span>10. Does ReAssure 3.0 cover non-payable hospital expenses? </span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-10" hidden>
+                <div class="faq-answer" id="faq-r3-10" hidden>
                   <p>
-                    <b>A **30-day initial waiting period** generally applies to illnesses during the first policy
-                      period</b>.
-                    However, accidental injuries covered under the policy are exempt from this initial waiting
-                    period
+                    Yes, ReAssure 3.0 offers an optional benefit called Safeguard+ that provides additional
+                    protection
+                    against
+                    specified non-payable hospital expenses. This feature is designed to help policyholders manage
+                    out-of-pocket
+                    costs that may not be covered under the base policy, such as certain medical procedures,
+                    treatments,
+                    or
+                    hospital services. The availability and terms of Safeguard+ may vary based on the selected
+                    variant
+                    and
+                    policy conditions, so it is important to review the policy documentation for specific details
+                    on
+                    coverage
+                    and eligibility.<br>
+
+                    However, it is important to understand that non-payable expense protection does not mean that
+                    every
+                    excluded
+                    or unrelated expense becomes payable.
+
 
                   </p>
                 </div>
@@ -9749,957 +11269,515 @@ width:250px;height:100px;justify-content: center;align-items:center;">
 
               <!-- FAQ 11 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-11">
-                  <span>11. Does ReAssure 2.0 have any permanent exclusions?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-11">
+                  <span>11. What is the claim settlement process for ReAssure 3.0? </span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
-                <div class="faq-answer" id="faq-r2-11" hidden>
+
+                <div class="faq-answer" id="faq-r3-11" hidden>
                   <p>
-                    Yes, ReAssure 2.0 has certain permanent exclusions that are not covered under the policy.
-                    These
-                    typically
-                    include certain treatments expenses remain excluded as per policy terms. Examples include
-                    cosmetic
-                    surgery, investigation-only hospitalisation, non-medically necessary treatment, hazardous
-                    activities
-                    and
-                    treatment, self-inflicted injuries and certain high-risk
-                    medical conditionsat excluded.
-                    It is important to review the policy wording and exclusions section to understand the
-                    specific conditions that are permanently excluded from coverage.
+                    The claim settlement process for ReAssure 3.0 typically involves the following steps:
+                    <ul1>
+                      <li>Notification: Inform the insurance company about the hospitalisation or medical event as
+                        soon
+                        as
+                        possible.</li>
+                      <li>Documentation: Submit the required claim documents, including hospital bills, discharge
+                        summary,
+                        medical reports, and any other relevant paperwork.</li>
+                      <li>Claim Assessment: The insurance company will review the submitted documents and assess
+                        the
+                        claim
+                        based
+                        on policy terms, coverage, and eligibility.</li>
+                      <li>Approval and Settlement: If the claim is approved, the insurance company will process
+                        the
+                        payment
+                        according to the policy terms. This may include direct payment to the hospital or
+                        reimbursement
+                        to
+                        the
+                        policyholder.</li>
+                    </ul1>
+                    It is important to follow the specific guidelines provided in the policy documentation and
+                    communicate
+                    with
+                    the insurance company for any additional requirements or clarifications during the claim
+                    process.
                   </p>
                 </div>
               </div>
 
-              <!-- FAQ 12` -->
+              <!-- FAQ 12 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-12">
-                  <span>12. Does ReAssure 2.0 cover hospitalisation for less than 24 hours?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-12">
+                  <span>12. Does ReAssure 3.0 cover hospitalisation for two hours? </span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
 
-                <div class="faq-answer" id="faq-r2-12" hidden>
+                <div class="faq-answer" id="faq-r3-12" hidden>
                   <p>
-                    Yes, ReAssure 2.0 covers hospitalisation for less than 24 hours, provided that the treatment
-                    is
-                    medically
-                    necessary and meets the policy's definition of hospitalisation. This means that even if you
-                    are
-                    admitted
-                    to
-                    the hospital for a short duration, such as for day care procedures or treatments that require
-                    observation,
-                    you may still be eligible for coverage under the policy. It is important to ensure that the
-                    treatment
-                    is
-                    performed in a recognised hospital and that all policy conditions are met for the claim to be
-                    valid.<br>
-                    AYUSH hospitalisation has a 24-hour requirement.
-
+                    Yes, ReAssure 3.0 covers hospitalisation for a minimum of two hours, which is a standard
+                    requirement
+                    for
+                    many health insurance policies. This means that if you are admitted to the hospital for at
+                    least
+                    two
+                    hours
+                    for treatment, the expenses incurred during that period may be eligible for coverage under the
+                    policy,
+                    subject to the terms and conditions outlined in the policy documentation. <br>AYUSH
+                    hospitalisation
+                    has a 24-hour requirement. This is useful for eligible short-duration and day-care treatments
+                    that
+                    do
+                    not
+                    necessarily require a
+                    conventional 24-hour hospital stay.
                   </p>
                 </div>
               </div>
-
 
               <!-- FAQ 13 -->
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-13">
-                  <span>13. Is the premium of ReAssure 2.0 justified when I rarely make claims?</span>
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-13">
+                  <span>13. If I already have ReAssure 2.0, should I migrate to ReAssure 3.0?</span>
                   <span class="faq-icon" aria-hidden="true">+</span>
                 </button>
-                <div class="faq-answer" id="faq-r2-13" hidden>
-                  <p>
 
-                    The premium of ReAssure 2.0 is justified even if you rarely make claims because health
-                    insurance
-                    is
-                    primarily
-                    about financial protection rather than frequent usage. The value of having insurance lies in
-                    the
-                    peace
-                    of
-                    mind it provides, knowing that you are covered for unexpected medical expenses, which can be
-                    substantial
+                <div class="faq-answer" id="faq-r3-13" hidden>
+                  <p>
+                    There is no universal answer. It depends on what you currently have and what you need going
+                    forward.
+
+                    ReAssure 3.0 may offer attractive advantages such as unlimited base coverage and optional Day
+                    1
+                    PED
+                    protection. However, your existing ReAssure 2.0 policy may already have completed waiting
+                    periods
                     and
-                    financially burdensome. Even if you do not make claims often, the coverage ensures that you
-                    are
-                    protected
-                    against high-cost hospitalizations, pre-existing conditions, and specified diseases when they
-                    occur.
-                    The
-                    features like ReAssure Forever and Booster+ further enhance the value by providing flexibility
-                    and
-                    additional
-                    benefits that can be utilized when needed, making the premium a worthwhile investment in your
-                    health
-                    and
-                    financial security.<br>
-                    Even one major hospitalisation can create a significant financial burden. The premium is
-                    therefore
-                    the
-                    cost
-                    of transferring a portion of that financial risk to the insurer.
+                    accumulated valuable benefits.
 
-                    A claim-free year should be viewed as a blessing, not as a reason to remain uninsured.
+                    We should compare:
+                    <ul1>
+                      <li>Your current ReAssure 2.0 coverage, benefits, and waiting periods.</li>
+                      <li>The features, benefits, and costs of ReAssure 3.0.</li>
+                      <li>Your current and future healthcare needs and financial responsibilities.</li>
+                      <li>Existing sum insured and accumulated Booster+ benefits.</li>
+                      <li> ReAssure Forever benefits</li>
+                      <li>PED waiting periods already served.</li>
+                      <li> Additional premium or underwriting loading.
+                      </li>
+                    </ul1>
 
-                  </p>
-                </div>
-              </div>
-
-
-              <!-- FAQ 14` -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-14">
-                  <span>14. Will my entire hospital bill be paid under ReAssure 2.0?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-                <div class="faq-answer" id="faq-r2-14" hidden>
-                  <p>
-
-                    ReAssure 2.0 is designed to cover hospitalisation expenses up to the base sum insured and any
-                    applicable
-                    accumulated benefits such as Booster+. However, it is important to note that certain
-                    exclusions,
-                    waiting
-                    periods, and policy terms may apply, which could affect the total amount reimbursed. While the
-                    policy
-                    aims
-                    to cover a significant portion of your hospital bill, there may be instances where some
-                    expenses
-                    are
-                    not
-                    covered or are subject to limits. It is essential to review the policy wording and understand
-                    the
-                    coverage
-                    details, including any co-payments, deductibles, or specific exclusions that may impact the
-                    reimbursement of
-                    your hospital bill.<br>The final payable amount depends on policy coverage, room eligibility,
-                    waiting
-                    periods, exclusions, co-payment, deductible, sub-limits and non-payable expenses.
-
-                    Optional Safeguard or Safeguard+ benefits may provide additional protection against specified
-                    non-payable
-                    items.
-
-                  </p>
-                </div>
-              </div>
-
-              <!-- FAQ 15 -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-15">
-                  <span>15. What happens if I do not make a claim during the policy year?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-
-                <div class="faq-answer" id="faq-r2-15" hidden>
-                  <p>
-                    Your unutilised sum insured can contribute towards the Booster+ accumulation, subject to the
-                    applicable
-                    terms. You may also qualify for a Live Healthy renewal discount based on eligible activity
-                    levels.
-
-                    Thus, a claim-free year can still provide value through the policy's accumulation and
-                    wellness-related
-                    benefits.
-
-
-                  </p>
-                </div>
-              </div>
-
-              <!-- FAQ 16 -->
-              <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r2-16">
-                  <span>16. How does the cashless facility work under ReAssure 2.0?</span>
-                  <span class="faq-icon" aria-hidden="true">+</span>
-                </button>
-
-                <div class="faq-answer" id="faq-r2-16" hidden>
-                  <p>
-                    ReAssure 2.0 can be used at any hospital that is recognised by the insurer and meets the
-                    policy's
-                    criteria for hospitalisation. It is important to check with the insurer or refer to the policy
-                    documentation to
-                    confirm whether a specific hospital is included in the network or recognised for claims
-                    processing.
-                    While
-                    you
-                    may have the flexibility to choose your preferred hospital, using a recognised hospital can
-                    facilitate
-                    smoother
-                    claims processing and ensure that you receive the benefits of your health insurance
-                    coverage.<br>
-                    Cashless treatment is available through the applicable network and authorisation process.
-
-                    For a non-network hospital, reimbursement may be available subject to policy conditions.
-
+                    The objective should be to improve your protection without unnecessarily sacrificing benefits
+                    already
+                    earned.
                   </p>
                 </div>
               </div>
             </div>
-          </div>
-
-          <!-- REASSURE 3.0 FAQ PANEL -->
-          <div class="faq-panel" id="faq-panel-r3" role="tabpanel" aria-labelledby="faq-tab-r3" data-faq-panel="r3"
-            hidden>
-            <h3 class="faq-category-title">Niva Bupa ReAssure 3.0</h3>
 
 
+            <!-- ASPIRE FAQ PANEL -->
 
-            <img src="https://github.com/girish8360/amli/raw/main/ra3%20logo.png" style="display: flex;margin: auto;
-width:250px;height:100px;justify-content: center;align-items:center;">
-
-            <!-- FAQ 1   -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-1">
-                <span>1. What makes ReAssure 3.0 different from conventional health insurance plans?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-1" hidden>
-                <p>
-                  ReAssure 3.0 introduces an unlimited base sum insured option, designed to provide extensive
-                  protection
-                  against repeated and potentially high-value hospitalisation expenses.
-
-                  Its key advantage is the ability to reduce concerns about exhausting a conventional fixed sum
-                  insured
-                  during
-                  multiple major hospitalisations.<br>
-
-                  ReAssure 3.0 is designed to provide comprehensive health coverage with features that go beyond
-                  traditional
-                  health insurance plans. It offers options for modifying waiting periods, Day 1 coverage for
-                  certain
-                  conditions, and a range of additional benefits such as Booster+, Lock the Clock, and Safeguard+.
-                  These
-                  features aim to provide more flexibility, better protection, and enhanced value for
-                  policyholders
-                  compared
-                  to conventional health insurance plans.
-                  Its important features include:
-                  <ul1>
-                    <li>ReAssure Forever – unlimited reinstatement feature, subject to the selected variant.</li>
-                    <li>Booster+ – carry forward unused Base Sum Insured, subject to applicable accumulation
-                      limits.
-                    </li>
-                    <li>Lock the Clock – applicable premium-age benefit subject to claim-related conditions.</li>
-                    <li>Safeguard+ – additional protection against specified non-payable expenses.</li>
-                    <li>Live Healthy – renewal discount based on eligible activity.</li>
-                    <li>Comprehensive coverage for pre-existing conditions after the waiting period.</li>
-                    <li>Coverage for specified diseases and procedures with defined waiting periods.</li>
-
-                    <li>Optional add-ons for enhanced protection.</li>
-
-                  </ul1>
-                  The availability of these benefits depends on the variant and selected options
-
-                </p>
-              </div>
-            </div>
-
-
-            <!-- FAQ 2 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-2">
-                <span>2. What does Unlimited Sum Insured actually mean?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-2" hidden>
-                <p>
-                  Unlimited Sum Insured means that the base sum insured can be reinstated without any upper limit,
-                  rather
-                  than
-                  restricting the base sum insured to a fixed amount such as ₹10 lakh, ₹25 lakh or ₹50 lakh.
-                  ,subject to
-                  the selected variant and policy conditions. This feature is designed to provide extensive
-                  protection
-                  against repeated and potentially high-value hospitalisation expenses, reducing concerns about
-                  exhausting
-                  a
-                  conventional fixed sum insured during multiple major hospitalisations. However, it is important
-                  to
-                  note
-                  that while the base sum insured may be unlimited, certain exclusions, waiting periods, and
-                  policy
-                  terms
-                  still apply.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 3 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-3">
-                <span>3. What is the waiting period for pre-existing diseases in ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-3" hidden>
-                <p>
-                  ReAssure 3.0 offers options for modifying the PED waiting period, including shorter waiting
-                  periods
-                  and
-                  eligible Day 1 coverage arrangements for specified conditions, subject to underwriting,
-                  applicable
-                  loading
-                  and policy acceptance. The selected option must be confirmed in the policy schedule.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 4  -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-4">
-                <span>4. Are there any exclusions or limitations under ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-4" hidden>
-                <p>
-                  ReAssure 3.0 offers options for modifying the PED waiting period, including shorter waiting
-                  periods
-                  and
-                  eligible Day 1 coverage arrangements for specified conditions, subject to underwriting,
-                  applicable
-                  loading
-                  and policy acceptance. The selected option must be confirmed in the policy schedule.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 5 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-5">
-                <span>5. Is every illness covered immediately after purchasing ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-5" hidden>
-                <p>
-                  ReAssure 3.0 generally applies a <b>30-day initial waiting period</b> for illnesses during the
-                  first
-                  policy
-                  period. However, accidental injuries covered under the policy are exempt from this initial
-                  waiting
-                  period.
-                  Certain other diseases and pre-existing conditions have separate waiting periods unless an
-                  applicable
-                  modification has been accepted.
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 6 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-6">
-                <span>6. If I have diabetes or hypertension, should I consider ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-6" hidden>
-                <p>
-                  It is certainly worth evaluating.
-
-                  For individuals with existing medical conditions, the most important consideration is not simply
-                  the
-                  sum
-                  insured but also how soon the policy can cover those conditions.
-
-                  ReAssure 3.0 offers a Day 1 PED option, subject to underwriting and acceptance. This can help
-                  eligible
-                  customers obtain protection earlier than under a conventional waiting-period arrangement.
-
-                  The final recommendation should be based on your medical history, underwriting terms, premium
-                  and
-                  overall
-                  coverage requirements.
-
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 7 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-7">
-                <span>7. Is unlimited coverage really necessary? Wouldn't ₹10 lakh or ₹25 lakh be
-                  sufficient?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-7" hidden>
-                <p>
-                  The adequacy of coverage depends on your individual circumstances, including your family's
-                  financial
-                  responsibilities, lifestyle, and potential healthcare costs. While ₹10 lakh or ₹25 lakh may be
-                  sufficient
-                  for
-                  some, others may require higher coverage to ensure comprehensive protection against unexpected
-                  medical
-                  expenses. Unlimited coverage can provide peace of mind and financial security, especially in the
-                  event
-                  of
-                  multiple or high-cost hospitalisations. It is advisable to assess your specific needs and
-                  consult
-                  with
-                  a
-                  certified insurance advisor to determine the appropriate level of coverage for your situation.
-                  The
-                  objective
-                  is not to encourage unnecessary medical expenditure, but to protect family savings from the
-                  financial impact of unexpected healthcare requirements.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 8 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-8">
-                <span>8. Is ReAssure 3.0 more expensive because of unlimited coverage?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-8" hidden>
-                <p>
-                  Not necessarily. The premium for ReAssure 3.0 is determined by various factors, including the
-                  selected
-                  variant,
-                  age, health status, location, selected variant, sum insured option, medical history, additional
-                  benefits.
-                  and underwriting terms. While unlimited coverage may influence the premium, it does not
-                  automatically make the policy more expensive. It is important to compare the benefits and
-                  features
-                  of
-                  ReAssure 3.0 with other plans to assess its value in relation to your specific needs and budget.
-                  While
-                  unlimited coverage may involve a higher premium than some conventional plans, the comparison
-                  should
-                  be
-                  made
-                  on the basis of the actual protection offered.
-
-                  It is important to compare the additional premium against the potential financial exposure that
-                  could
-                  arise
-                  from exhausting a limited cover.
-
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 9 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-9">
-                <span>9. What is Lock the Clock in ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-answer" id="faq-r3-9" hidden>
-                <p>
-                  Lock the Clock is a unique feature in ReAssure 3.0 that allows policyholders to maintain their
-                  premium
-                  age
-                  even after a claim, subject to certain conditions. This means that if you make a claim, your
-                  premium
-                  age
-                  will not increase, potentially keeping your future premiums lower than they would be under a
-                  traditional
-                  policy structure. This feature is designed to provide financial relief and stability for
-                  policyholders
-                  who
-                  may face increased healthcare costs due to claims while ensuring that their insurance remains
-                  affordable
-                  in
-                  the long term. The specific terms and conditions of Lock the Clock should be reviewed in the
-                  policy
-                  documentation.
-
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 10 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-10">
-                <span>10. Does ReAssure 3.0 cover non-payable hospital expenses? </span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-10" hidden>
-                <p>
-                  Yes, ReAssure 3.0 offers an optional benefit called Safeguard+ that provides additional
-                  protection
-                  against
-                  specified non-payable hospital expenses. This feature is designed to help policyholders manage
-                  out-of-pocket
-                  costs that may not be covered under the base policy, such as certain medical procedures,
-                  treatments,
-                  or
-                  hospital services. The availability and terms of Safeguard+ may vary based on the selected
-                  variant
-                  and
-                  policy conditions, so it is important to review the policy documentation for specific details on
-                  coverage
-                  and eligibility.<br>
-
-                  However, it is important to understand that non-payable expense protection does not mean that
-                  every
-                  excluded
-                  or unrelated expense becomes payable.
-
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 11 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-11">
-                <span>11. What is the claim settlement process for ReAssure 3.0? </span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-11" hidden>
-                <p>
-                  The claim settlement process for ReAssure 3.0 typically involves the following steps:
-                  <ul1>
-                    <li>Notification: Inform the insurance company about the hospitalisation or medical event as
-                      soon
-                      as
-                      possible.</li>
-                    <li>Documentation: Submit the required claim documents, including hospital bills, discharge
-                      summary,
-                      medical reports, and any other relevant paperwork.</li>
-                    <li>Claim Assessment: The insurance company will review the submitted documents and assess the
-                      claim
-                      based
-                      on policy terms, coverage, and eligibility.</li>
-                    <li>Approval and Settlement: If the claim is approved, the insurance company will process the
-                      payment
-                      according to the policy terms. This may include direct payment to the hospital or
-                      reimbursement
-                      to
-                      the
-                      policyholder.</li>
-                  </ul1>
-                  It is important to follow the specific guidelines provided in the policy documentation and
-                  communicate
-                  with
-                  the insurance company for any additional requirements or clarifications during the claim
-                  process.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 12 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-12">
-                <span>12. Does ReAssure 3.0 cover hospitalisation for two hours? </span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-12" hidden>
-                <p>
-                  Yes, ReAssure 3.0 covers hospitalisation for a minimum of two hours, which is a standard
-                  requirement
-                  for
-                  many health insurance policies. This means that if you are admitted to the hospital for at least
-                  two
-                  hours
-                  for treatment, the expenses incurred during that period may be eligible for coverage under the
-                  policy,
-                  subject to the terms and conditions outlined in the policy documentation. <br>AYUSH
-                  hospitalisation
-                  has a 24-hour requirement. This is useful for eligible short-duration and day-care treatments
-                  that
-                  do
-                  not
-                  necessarily require a
-                  conventional 24-hour hospital stay.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 13 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-r3-13">
-                <span>13. If I already have ReAssure 2.0, should I migrate to ReAssure 3.0?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-r3-13" hidden>
-                <p>
-                  There is no universal answer. It depends on what you currently have and what you need going
-                  forward.
-
-                  ReAssure 3.0 may offer attractive advantages such as unlimited base coverage and optional Day 1
-                  PED
-                  protection. However, your existing ReAssure 2.0 policy may already have completed waiting
-                  periods
-                  and
-                  accumulated valuable benefits.
-
-                  We should compare:
-                  <ul1>
-                    <li>Your current ReAssure 2.0 coverage, benefits, and waiting periods.</li>
-                    <li>The features, benefits, and costs of ReAssure 3.0.</li>
-                    <li>Your current and future healthcare needs and financial responsibilities.</li>
-                    <li>Existing sum insured and accumulated Booster+ benefits.</li>
-                    <li> ReAssure Forever benefits</li>
-                    <li>PED waiting periods already served.</li>
-                    <li> Additional premium or underwriting loading.
-                    </li>
-                  </ul1>
-
-                  The objective should be to improve your protection without unnecessarily sacrificing benefits
-                  already
-                  earned.
-                </p>
-              </div>
-            </div>
-          </div>
-
-
-          <!-- ASPIRE FAQ PANEL -->
-
-          <div class="faq-panel" id="faq-panel-aspire" role="tabpanel" aria-labelledby="faq-tab-aspire"
-            data-faq-panel="aspire" hidden>
-            <h3 class="faq-category-title">Niva Bupa Aspire</h3>
-            <img src="https://github.com/girish8360/amli/raw/main/aspire%20logo.jpg" style="display: flex;margin: auto;
+            <div class="faq-panel" id="faq-panel-aspire" role="tabpanel" aria-labelledby="faq-tab-aspire"
+              data-faq-panel="aspire" hidden>
+              <h3 class="faq-category-title">Niva Bupa Aspire</h3>
+              <img src="https://github.com/girish8360/amli/raw/main/aspire%20logo.jpg" style="display: flex;margin: auto;
 width:250px;height:150px;justify-content: center;align-items: center;">
 
-            <!-- FAQ 1  -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-1">
-                <span>1.What makes Aspire different from other health insurance policies?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
+              <!-- FAQ 1  -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-1">
+                  <span>1.What makes Aspire different from other health insurance policies?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
 
-              <div class="faq-answer" id="faq-aspire-1" hidden>
-                <p>
-                  Aspire is designed to offer more than conventional hospitalisation coverage.
+                <div class="faq-answer" id="faq-aspire-1" hidden>
+                  <p>
+                    Aspire is designed to offer more than conventional hospitalisation coverage.
 
-                  Along with regular health insurance benefits, it offers the M-iracle maternity benefit, which
-                  includes
-                  eligible delivery-related expenses, IVF, surrogacy, adoption-related benefits, prenatal
-                  check-ups
-                  and
-                  vaccinations.
+                    Along with regular health insurance benefits, it offers the M-iracle maternity benefit, which
+                    includes
+                    eligible delivery-related expenses, IVF, surrogacy, adoption-related benefits, prenatal
+                    check-ups
+                    and
+                    vaccinations.
 
-                  It also offers features such as Booster+, ReAssure Forever, WellConsult OPD, Cash-Bag and Future
-                  Ready.
+                    It also offers features such as Booster+, ReAssure Forever, WellConsult OPD, Cash-Bag and
+                    Future
+                    Ready.
 
-                  This makes Aspire an interesting option for individuals and couples who want to plan their
-                  healthcare
-                  and
-                  family protection together.
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 2 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-2">
-                <span>2. What are the key features of Aspire?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-aspire-2" hidden>
-                <p>
-                  Aspire offers a range of features designed to provide comprehensive health and family
-                  protection.
-                  Key
-                  features include:
-                  <ul1>
-                    <li>Booster+: Carry forward unused base sum insured to the next policy year, subject to
-                      accumulation
-                      limits. </li>
-                    <li>ReAssure Forever: Unlimited reinstatement of base sum insured after a claim.</li>
-                    <li>M-iracle Maternity Benefit: Coverage for eligible delivery-related expenses, IVF,
-                      surrogacy,
-                      adoption,
-                      prenatal check-ups, and vaccinations.</li>
-                    <li>WellConsult OPD: Access to outpatient consultations and treatments.</li>
-                    <li>Cash-Bag: Financial support for specified non-payable expenses.</li>
-                    <li>Future Ready: Additional benefits and options for long-term health planning.</li>
-                  </ul1>
-                  These features make Aspire a versatile health insurance option that addresses both immediate
-                  healthcare needs and long-term family planning considerations.
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 3 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-3">
-                <span>3. How does Aspire cover maternity expenses?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-aspire-3" hidden>
-                <p>
-                  Aspire covers maternity expenses through its M-iracle maternity benefit, which includes coverage
-                  for
-                  eligible
-                  delivery-related expenses, IVF treatments, surrogacy, adoption-related costs, prenatal
-                  check-ups,
-                  and
-                  vaccinations. The specific coverage details, waiting periods, and limits for maternity benefits
-                  are
-                  outlined
-                  in the policy documentation. <br>
-                  Aspire offers maternity protection through its M-iracle benefit.
-
-                  Depending on the selected option and applicable policy terms, coverage includes:
-                  <ul1>
-                    <li>Normal delivery-related expenses</li>
-                    <Li> Caesarean delivery</Li>
-                    <li>Eligible IVF treatments</li>
-                    <li>Surrogacy related benefits</li>
-                    <li>Adoption-related costs</li>
-                    <li>Prenatal check-ups</li>
-                    <li> Vaccinations</li>
-                  </ul1>
-                  The applicable waiting periods, limits, eligibility and benefit conditions should be carefully
-                  checked
-                  before purchasing the policy.
-
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 4 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-4">
-                <span>4. Does Aspire cover normal and Caesarean deliveries equally?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-
-              <div class="faq-answer" id="faq-aspire-4" hidden>
-                <p>
-                  Yes, Aspire covers both normal and Caesarean deliveries, under its M-iracle benefit.
-                  subject to the terms and conditions outlined in the
-                  policy documentation. The coverage includes eligible expenses related to both types of
-                  deliveries,
-                  ensuring
-                  that policyholders have access to comprehensive maternity care.<br>
-                  The final benefit may therefore differ depending on the selected variant and coverage option.
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 5 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-5">
-                <span>5. Does Aspire cover surrogacy and adoption?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-answer" id="faq-aspire-5" hidden>
-                <p>
-                  Yes, Aspire includes specified surrogacy and adoption-related benefits under its M-iracle
-                  feature.
-                  , subject to
-                  the terms and conditions outlined in the policy documentation. This coverage includes eligible
-                  costs
-                  associated with surrogacy procedures and adoption processes, providing financial support for
-                  individuals and couples planning to expand their families through these methods.<br>
-                  However, these benefits have specific eligibility requirements, documentation requirements and
-                  financial
-                  limits. It is important to review the applicable policy wording before making a decision.
-
-                </p>
-              </div>
-            </div>
-
-            <!-- FAQ 6 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-6">
-                <span>6. Is there a waiting period for maternity benefits?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-answer" id="faq-aspire-6" hidden>
-                <p>
-                  Yes, there is a waiting period for maternity benefits under Aspire's M-iracle feature. The
-                  specific
-                  duration
-                  of the waiting period may vary based on the selected variant and policy terms. <br>
-                  It is advisable to purchase the policy well before planning a pregnancy rather than waiting
-                  until
-                  maternity
-                  expenses become imminent.
-                  This allows the policyholder to complete the applicable waiting period and understand the
-                  available
-                  benefits
-                  in advance.
-                </p>
-              </div>
-            </div>
-
-
-            <!-- FAQ 7 -->
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-7">
-                <span>7. What is Future Ready in Aspire?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-answer" id="faq-aspire-7" hidden>
-                <p>
-                  Future Ready is a distinctive feature that helps address a common concern among young couples:
-                  what
-                  happens
-                  when their family expands?<br>
-                  Future Ready is a feature in Aspire that provides additional benefits and options for long-term
-                  health
-                  planning. It is designed to help policyholders prepare for future healthcare needs and expenses,
-                  offering
-                  flexibility and support for various medical situations that may arise over time.
-                </p>
-              </div>
-            </div>
-          </div>
-
-
-
-          <!-- WhatsApp Enquiry -->
-          <div class="faq-cta">
-            <h3>Your family's financial future
-              deserves a plan, not a promise.</h3>
-
-            <p>
-              My role is to understand your financial
-              responsibilities, assess your protection needs
-              and help you make informed insurance decisions.
-            </p>
-
-            <!-- STICKY NAVBAR -->
-
-            <div class="topstrip">
-              <div class="wrap">
-                <span><b>Girish Gaur</b> · Certified Insurance Advisor · Saharanpur, Uttar Pradesh</span>
-                <span>Axis Max Life Insurance &nbsp;|&nbsp; Niva Bupa Health Insurance</span>
-              </div>
-            </div>
-
-            <nav class="site-nav" aria-label="Main navigation">
-              <div class="wrap nav-in">
-                <a class="brand" href="#top" aria-label="Girish Gaur — Home">
-                  <img src="https://raw.githubusercontent.com/girish8360/girish8360/main/girish_snap.jpg"
-                    alt="Portrait of Girish Gaur">
-                  <span class="bt">
-                    <b>GIRISH GAUR </b>
-                    <span>Certified Insurance Advisor</span>
-
-                </a>
-
-                <div class="nav-links">
-
-
-                  <a class="nav-cta call-btn" href="tel:+917906284866">
-                    <i class="fas fa-phone" aria-hidden="true"></i>
-                    Call Now
-                  </a>
-
-                  <a class="nav-cta whatsapp-btn"
-                    href="https://wa.me/918859662533?text=Hello%20Girish%20Ji%2C%20I%20would%20like%20to%20know%20more%20about%20your%20insurance%20services."
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
-                    Chat on WhatsApp
-                  </a>
-
-                  <a class="nav-cta mail-btn" href="mailto:girish.garry4u@gmail.com" target="_blank"
-                    rel="noopener noreferrer">
-                    <i class="fa-solid fa-at me-2" style="font-size:30px"></i>
-
-
-                    Mail Us
-                  </a>
+                    This makes Aspire an interesting option for individuals and couples who want to plan their
+                    healthcare
+                    and
+                    family protection together.
+                  </p>
                 </div>
               </div>
-            </nav>
 
-            <script>
-              (function () {
-                const section = document.getElementById('insurance-faq');
-                if (!section) return;
-                const tabs = Array.from(section.querySelectorAll('[data-faq-tab]'));
-                const panels = Array.from(section.querySelectorAll('[data-faq-panel]'));
-                const search = section.querySelector('#faq-search');
-                const empty = section.querySelector('#faq-empty');
-                const expand = section.querySelector('#faq-expand-all');
-                const collapse = section.querySelector('#faq-collapse-all');
-                let activeKey = 'life';
+              <!-- FAQ 2 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-2">
+                  <span>2. What are the key features of Aspire?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
 
-                function activePanel() { return panels.find(panel => panel.dataset.faqPanel === activeKey); }
-                function setQuestionState(button, open) {
-                  const answer = document.getElementById(button.getAttribute('aria-controls'));
-                  button.setAttribute('aria-expanded', open ? 'true' : 'false');
-                  if (answer) answer.hidden = !open;
-                  const icon = button.querySelector('.faq-icon');
-                  if (icon) icon.textContent = open ? '−' : '+';
-                }
-                function filterQuestions() {
-                  const panel = activePanel();
-                  if (!panel) return;
-                  const term = (search.value || '').trim().toLocaleLowerCase();
-                  let visible = 0;
-                  panel.querySelectorAll('.faq-item').forEach(item => {
-                    const match = !term || item.textContent.toLocaleLowerCase().includes(term);
-                    item.hidden = !match;
-                    if (match) visible++;
-                    if (!match) setQuestionState(item.querySelector('.faq-question'), false);
-                  });
-                  empty.style.display = visible ? 'none' : 'block';
-                }
-                function activateTab(key, focusTab) {
-                  activeKey = key;
-                  tabs.forEach(tab => {
-                    const selected = tab.dataset.faqTab === key;
-                    tab.setAttribute('aria-selected', selected ? 'true' : 'false');
-                    tab.tabIndex = selected ? 0 : -1;
-                    if (selected && focusTab) tab.focus();
-                  });
-                  panels.forEach(panel => { panel.hidden = panel.dataset.faqPanel !== key; });
-                  search.value = '';
-                  filterQuestions();
-                }
-                tabs.forEach((tab, index) => {
-                  tab.addEventListener('click', () => activateTab(tab.dataset.faqTab, false));
-                  tab.addEventListener('keydown', event => {
-                    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-                    event.preventDefault();
-                    let next = index;
-                    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-                    if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
-                    if (event.key === 'Home') next = 0;
-                    if (event.key === 'End') next = tabs.length - 1;
-                    activateTab(tabs[next].dataset.faqTab, true);
-                  });
-                });
-                section.querySelectorAll('.faq-question').forEach(button => {
-                  button.addEventListener('click', () => setQuestionState(button, button.getAttribute('aria-expanded') !== 'true'));
-                });
-                search.addEventListener('input', filterQuestions);
-                expand.addEventListener('click', () => {
-                  const panel = activePanel();
-                  if (panel) panel.querySelectorAll('.faq-item:not([hidden]) .faq-question').forEach(button => setQuestionState(button, true));
-                });
-                collapse.addEventListener('click', () => {
-                  const panel = activePanel();
-                  if (panel) panel.querySelectorAll('.faq-question').forEach(button => setQuestionState(button, false));
-                });
-                activateTab('life', false);
-              })();
-            </script>
+                <div class="faq-answer" id="faq-aspire-2" hidden>
+                  <p>
+                    Aspire offers a range of features designed to provide comprehensive health and family
+                    protection.
+                    Key
+                    features include:
+                    <ul1>
+                      <li>Booster+: Carry forward unused base sum insured to the next policy year, subject to
+                        accumulation
+                        limits. </li>
+                      <li>ReAssure Forever: Unlimited reinstatement of base sum insured after a claim.</li>
+                      <li>M-iracle Maternity Benefit: Coverage for eligible delivery-related expenses, IVF,
+                        surrogacy,
+                        adoption,
+                        prenatal check-ups, and vaccinations.</li>
+                      <li>WellConsult OPD: Access to outpatient consultations and treatments.</li>
+                      <li>Cash-Bag: Financial support for specified non-payable expenses.</li>
+                      <li>Future Ready: Additional benefits and options for long-term health planning.</li>
+                    </ul1>
+                    These features make Aspire a versatile health insurance option that addresses both immediate
+                    healthcare needs and long-term family planning considerations.
 
-      </section>
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-3">
+                  <span>3. How does Aspire cover maternity expenses?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-aspire-3" hidden>
+                  <p>
+                    Aspire covers maternity expenses through its M-iracle maternity benefit, which includes
+                    coverage
+                    for
+                    eligible
+                    delivery-related expenses, IVF treatments, surrogacy, adoption-related costs, prenatal
+                    check-ups,
+                    and
+                    vaccinations. The specific coverage details, waiting periods, and limits for maternity
+                    benefits
+                    are
+                    outlined
+                    in the policy documentation. <br>
+                    Aspire offers maternity protection through its M-iracle benefit.
+
+                    Depending on the selected option and applicable policy terms, coverage includes:
+                    <ul1>
+                      <li>Normal delivery-related expenses</li>
+                      <Li> Caesarean delivery</Li>
+                      <li>Eligible IVF treatments</li>
+                      <li>Surrogacy related benefits</li>
+                      <li>Adoption-related costs</li>
+                      <li>Prenatal check-ups</li>
+                      <li> Vaccinations</li>
+                    </ul1>
+                    The applicable waiting periods, limits, eligibility and benefit conditions should be carefully
+                    checked
+                    before purchasing the policy.
+
+
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-4">
+                  <span>4. Does Aspire cover normal and Caesarean deliveries equally?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="faq-answer" id="faq-aspire-4" hidden>
+                  <p>
+                    Yes, Aspire covers both normal and Caesarean deliveries, under its M-iracle benefit.
+                    subject to the terms and conditions outlined in the
+                    policy documentation. The coverage includes eligible expenses related to both types of
+                    deliveries,
+                    ensuring
+                    that policyholders have access to comprehensive maternity care.<br>
+                    The final benefit may therefore differ depending on the selected variant and coverage option.
+
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-5">
+                  <span>5. Does Aspire cover surrogacy and adoption?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" id="faq-aspire-5" hidden>
+                  <p>
+                    Yes, Aspire includes specified surrogacy and adoption-related benefits under its M-iracle
+                    feature.
+                    , subject to
+                    the terms and conditions outlined in the policy documentation. This coverage includes eligible
+                    costs
+                    associated with surrogacy procedures and adoption processes, providing financial support for
+                    individuals and couples planning to expand their families through these methods.<br>
+                    However, these benefits have specific eligibility requirements, documentation requirements and
+                    financial
+                    limits. It is important to review the applicable policy wording before making a decision.
+
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 6 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-6">
+                  <span>6. Is there a waiting period for maternity benefits?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" id="faq-aspire-6" hidden>
+                  <p>
+                    Yes, there is a waiting period for maternity benefits under Aspire's M-iracle feature. The
+                    specific
+                    duration
+                    of the waiting period may vary based on the selected variant and policy terms. <br>
+                    It is advisable to purchase the policy well before planning a pregnancy rather than waiting
+                    until
+                    maternity
+                    expenses become imminent.
+                    This allows the policyholder to complete the applicable waiting period and understand the
+                    available
+                    benefits
+                    in advance.
+                  </p>
+                </div>
+              </div>
+
+
+              <!-- FAQ 7 -->
+              <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-aspire-7">
+                  <span>7. What is Future Ready in Aspire?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" id="faq-aspire-7" hidden>
+                  <p>
+                    Future Ready is a distinctive feature that helps address a common concern among young couples:
+                    what
+                    happens
+                    when their family expands?<br>
+                    Future Ready is a feature in Aspire that provides additional benefits and options for
+                    long-term
+                    health
+                    planning. It is designed to help policyholders prepare for future healthcare needs and
+                    expenses,
+                    offering
+                    flexibility and support for various medical situations that may arise over time.
+                  </p>
+                </div>
+              </div>
+
+
+            </div>
+
+            <div class="faq-disclaimer">
+              <p>
+                <b>Disclaimer:</b> The information provided on this FAQ Section is intended solely for general
+                awareness
+                and
+                educational purposes and
+                does not constitute professional advice. Product features, benefits, eligibility, premium payment
+                terms,
+                exclusions, surrender provisions and tax treatmentare subject to the respective policy documents,
+                prospectuses, benefit illustrations and prevailing regulations.<br>
+
+                Returns under Unit Linked Insurance Plans (ULIPs) are market-linked and are not guaranteed. Bonuses
+                under
+                participating plans are subject to declaration by the insurer. Guaranteed benefits are payable
+                strictly
+                in
+                accordance with the policy terms and conditions.<br>
+
+                Tax benefits are subject to prevailing income-tax laws and individual eligibility. Past performance,
+                illustrative returns or projected benefits should not be considered a guarantee of future
+                performance.
+                <br> The content is based on publicly available information and
+                may not reflect the most current policy terms, conditions, or regulatory requirements. For specific
+                guidance regarding your insurance needs, please consult a certified insurance advisor or refer to
+                the
+                official policy documentation.
+              </p>
+            </div>
+
+            <!-- WhatsApp Enquiry -->
+            <div class="faq-cta">
+              <h3>Your family's financial future
+                deserves a plan, not a promise.</h3>
+
+              <p>
+                My role is to understand your financial
+                responsibilities, assess your protection needs
+                and help you make informed insurance decisions.
+              </p>
+
+              <!-- STICKY NAVBAR -->
+
+              <div class="topstrip">
+                <div class="wrap">
+                  <span><b>Girish Gaur</b> · Certified Insurance Advisor · Saharanpur, Uttar Pradesh</span>
+                  <span>Axis Max Life Insurance &nbsp;|&nbsp; Niva Bupa Health Insurance</span>
+                </div>
+              </div>
+
+              <nav class="site-nav" aria-label="Main navigation">
+                <div class="wrap nav-in">
+                  <a class="brand" href="#top" aria-label="Girish Gaur — Home">
+                    <img src="https://raw.githubusercontent.com/girish8360/girish8360/main/girish_snap.jpg"
+                      alt="Portrait of Girish Gaur">
+                    <span class="bt">
+                      <b>GIRISH GAUR </b>
+                      <span>Certified Insurance Advisor</span>
+
+                  </a>
+
+                  <div class="nav-links">
+
+
+                    <a class="nav-cta call-btn" href="tel:+917906284866">
+                      <i class="fas fa-phone" aria-hidden="true"></i>
+                      Call Now
+                    </a>
+
+                    <a class="nav-cta whatsapp-btn"
+                      href="https://wa.me/918859662533?text=Hello%20Girish%20Ji%2C%20I%20would%20like%20to%20know%20more%20about%20your%20insurance%20services."
+                      target="_blank" rel="noopener noreferrer">
+                      <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                      WhatsApp
+                    </a>
+
+                    <a class="nav-cta mail-btn" href="mailto:girish.garry4u@gmail.com" target="_blank"
+                      rel="noopener noreferrer">
+                      <i class="fa-solid fa-at me-2" style="font-size:30px"></i>
+
+
+                      Mail Us
+                    </a>
+                  </div>
+                </div>
+              </nav>
+
+              <script>
+                (function () {
+                  const section = document.getElementById('insurance-faq');
+                  if (!section) return;
+                  const tabs = Array.from(section.querySelectorAll('[data-faq-tab]'));
+                  const panels = Array.from(section.querySelectorAll('[data-faq-panel]'));
+                  const search = section.querySelector('#faq-search');
+                  const empty = section.querySelector('#faq-empty');
+                  const expand = section.querySelector('#faq-expand-all');
+                  const collapse = section.querySelector('#faq-collapse-all');
+                  let activeKey = 'r2';
+
+                  function activePanel() { return panels.find(panel => panel.dataset.faqPanel === activeKey); }
+                  function setQuestionState(button, open) {
+                    const answer = document.getElementById(button.getAttribute('aria-controls'));
+                    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                    if (answer) answer.hidden = !open;
+                    const icon = button.querySelector('.faq-icon');
+                    if (icon) icon.textContent = open ? '−' : '+';
+                  }
+                  function filterQuestions() {
+                    const panel = activePanel();
+                    if (!panel) return;
+                    const term = (search.value || '').trim().toLocaleLowerCase();
+                    let visible = 0;
+                    panel.querySelectorAll('.faq-item').forEach(item => {
+                      const match = !term || item.textContent.toLocaleLowerCase().includes(term);
+                      item.hidden = !match;
+                      if (match) visible++;
+                      if (!match) setQuestionState(item.querySelector('.faq-question'), false);
+                    });
+                    empty.style.display = visible ? 'none' : 'block';
+                  }
+                  function activateTab(key, focusTab) {
+                    activeKey = key;
+                    tabs.forEach(tab => {
+                      const selected = tab.dataset.faqTab === key;
+                      tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+                      tab.tabIndex = selected ? 0 : -1;
+                      if (selected && focusTab) tab.focus();
+                    });
+                    panels.forEach(panel => { panel.hidden = panel.dataset.faqPanel !== key; });
+                    search.value = '';
+                    filterQuestions();
+                  }
+                  tabs.forEach((tab, index) => {
+                    tab.addEventListener('click', () => activateTab(tab.dataset.faqTab, false));
+                    tab.addEventListener('keydown', event => {
+                      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+                      event.preventDefault();
+                      let next = index;
+                      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+                      if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+                      if (event.key === 'Home') next = 0;
+                      if (event.key === 'End') next = tabs.length - 1;
+                      activateTab(tabs[next].dataset.faqTab, true);
+                    });
+                  });
+                  section.querySelectorAll('.faq-question').forEach(button => {
+                    button.addEventListener('click', () => setQuestionState(button, button.getAttribute('aria-expanded') !== 'true'));
+                  });
+                  search.addEventListener('input', filterQuestions);
+                  expand.addEventListener('click', () => {
+                    const panel = activePanel();
+                    if (panel) panel.querySelectorAll('.faq-item:not([hidden]) .faq-question').forEach(button => setQuestionState(button, true));
+                  });
+                  collapse.addEventListener('click', () => {
+                    const panel = activePanel();
+                    if (panel) panel.querySelectorAll('.faq-question').forEach(button => setQuestionState(button, false));
+                  });
+                  activateTab('r2', false);
+                })();
+              </script>
+
+          </section>
+
+          <!-- ================= TEMP CARDS ================= -->
+
+          <section class="container my-5" style="background:maroon;color:#fff;">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="goals">
+                  <h2 style="color: black;font-weight: bold;">Let's become<br>Financially Strong</h2>
+                  <div class="goal-chips">
+
+
+                    <span class="chip"><a target="_blank"
+                        href="https://girish8360.github.io/amli/GIRISH-NB-LEAFLET.HTM#rea3">ReAssure 3.0</a></span>
+
+                    <span class="chip"><a target="_blank"
+                        href="https://girish8360.github.io/amli/GIRISH-NB-LEAFLET.HTM#rea2">ReAssure 2.0 </a> </span>
+
+                    <span class="chip"><a target="_blank"
+                        href="https://girish8360.github.io/amli/GIRISH-NB-LEAFLET.HTM#pa">PERSONAL
+                        ACCIDENT <br>PRODUCTS</a></span>
+
+                    <span class="chip"><a target="_blank"
+                        href="https://girish8360.github.io/amli/GIRISH-NB-LEAFLET.HTM#travel">
+
+                        Travel Insurance</a> </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
 
 
     <!-- ================= FOOTER ================= -->
